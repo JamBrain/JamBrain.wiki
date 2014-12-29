@@ -1,6 +1,6 @@
 # Ludum Dare Repository Explained
 
-**/www/** - The live website, as seen on http://wip.ludumdare.com/ (Cloudflare) or http://wip-direct.ludumdare.com (direct)
+**/www/** - The live website, as seen on https://wip.ludumdare.com/ (Cloudflare) or http://wip-direct.ludumdare.com (direct)
 
 **/www/api/** - The live API, as seen on http://wip-api.ludumdare.com/
 
