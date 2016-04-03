@@ -1,0 +1,1 @@
+Stub for Auth (authentication website)
