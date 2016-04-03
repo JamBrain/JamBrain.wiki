@@ -1,4 +1,3 @@
-## The Static Website
 The static website is where static files come from. To avoid sending extra cookies, the static files are retrieved by different domains than the main website, often the "ORG" version of our sites.
 
 * `static.jamdb.org` <- Active
@@ -15,7 +14,7 @@ To keep costs low, the static website is designed to take advantage of CloudFlar
 * `.js`, `.json`, `.css` - Mainly for `/internal/` and `/external/` use
 * `.png`, `.jpeg`, `.jpg` - User uploaded image content (PNG preferred)
 * `.gif` - User uploaded animated image content
-* `.webp` - Not a user uploadable type, but available as an optimized 
+* `.webp` - Not a user uploadable type, but available as an optimized output type
 
 Support for caching video files (`.mp4`, `.webm`) as an alternative to `.gif` is currently experimental. Files presented to users are stripped of audio, and transcoded (only if not using a desirable codec). At the time of this writing (April 3rd), it is unconfirmed to work. It's working inside the VM, but due to transcoding's speed, is currently disabled. Experimentation is being done on the `static.ldjam.org` domain.
 
@@ -25,7 +24,7 @@ Caching of audio (`.mp3`, `.aac`) is roughed out as well, but like video, audio 
 
 The problem with Audio is that services like SoundCloud, though great, impose limitations on number of minutes of audio you can have on your account. They pay their bills by selling premium accounts. Also their API is a little broken at the moment (in Chrome). I can't reliably set up **Jammer Radio** a reality until they fix it.
 
-## URLs
+# URLs
 Files on the static website are fetched from several URLs. Though some of these URLs are dynamic (`/info/`, `/content/`), the static website is **NOT** presented as an API (i.e. versioned).
 
 * `/content/...` - Processed user uploaded assets
@@ -36,10 +35,27 @@ Files on the static website are fetched from several URLs. Though some of these 
 * `/external/...` - 3rd party libraries, style sheets, other static data
 
 ## `/content/` URLs
-`/content/` is a real directory on the server, containing symlinks to original files ...
+`/content/` is a real directory on the server, containing symlinks to original files, or processed versions of those same files if they incur any changes.
 
-## Smart `/content/` types
-...
+Work with content URLs is handled by adding additional file extensions. To perform a conversion, you append a desired target file extension, and the server will handle the rest. For example:
+
+`/content/.../ID.png.jpeg` - Source file is a `.png`, but a `.jpeg` is the desired output.
+
+The initial request for a conversion will incur a slight performance hit, but subsequent requests will return a cached copy, and eventually a CloudFlare cahced copy.
+
+Additional operations include:
+
+* `.wXX` - Target width of image
+* `.hXX` - Target height of image
+* `.f` - Fit (and crop) image to specified dimensions
+* `.o` - Optimize image (strip, quantize, etc)
+
+There are some limitations:
+
+* Images can be no larger than original
+* Fitted images can be no larger than 1024x1024
+
+TODO: Determine if this should be locked down. It can potentially be abused to both waste hard drive space, and CPU.
 
 ### Image Optimizer
 The following file extensions will redirect to you optimized files for your browser.
