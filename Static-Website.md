@@ -22,7 +22,7 @@ Full length video files with audio should be uploaded to YouTube instead. We wil
 
 Caching of audio (`.mp3`, `.aac`) is roughed out as well, but like video, audio also requires transcoding. Undecided if we should allow it, then transcode it. 
 
-The problem with Audio is that services like SoundCloud, though great, impose limitations on number of minutes of audio you can have on your account. They pay their bills by selling premium accounts. Also their API is a little broken at the moment (in Chrome). I can't reliably set up **Jammer Radio** a reality until they fix it.
+The problem with Audio is that services like SoundCloud, though great, impose limitations on number of minutes of audio you can have on your account. They pay their bills by selling premium accounts. Also their API is a little broken at the moment (in Chrome). I can't reliably set up **Jammer Radio** until they fix it.
 
 # URLs
 Files on the static website are fetched from several URLs. Though some of these URLs are dynamic (`/info/`, `/content/`), the static website is **NOT** presented as an API (i.e. versioned).
