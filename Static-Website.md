@@ -52,8 +52,10 @@ Additional operations include:
 
 There are some limitations:
 
-* Images can be no larger than original
+* Images can be no larger than original (unless fitted)
 * Fitted images can be no larger than 1024x1024
+* Fitted images require both dimensions
+* Images will always maintain aspect ratio. You cannot stretch an image
 
 TODO: Determine if this should be locked down. It can potentially be abused to both waste hard drive space, and CPU.
 
