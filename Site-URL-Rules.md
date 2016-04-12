@@ -9,8 +9,8 @@ The root script is a simple PHP script that references a style and root node use
 
 Root sites include:
 
-* ldjam.com
-* jammer.bio
+* https://ldjam.com
+* https://jammer.bio
 
 # API sites
 API sites are
