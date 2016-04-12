@@ -19,7 +19,7 @@ Static Content URLs don't follow the above rules. Given a URL like the following
 
 `//static.ldjam.org/content/2016/020222/18271.jpg`
 
-This either resolves to a legitimate file or symlink to a file, or runs a script `content.php` to generate the file/symlink (where possible), before redirecting to the file. This should be transparent to the user.
+This either resolves to a legitimate file or symlink to a file, or runs a script `content.php` to generate the file/symlink (where possible), before redirecting to the file. This is transparent to the user, but functionally different than other URLs.
 
 Some files require extra permissions to generate (i.e. video transcodes) due to excessive time required to generate, or ease of abuse.
 
