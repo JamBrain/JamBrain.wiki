@@ -7,6 +7,11 @@ The general configuration of a root site is that all URLs are rewritten so that 
 
 The root script is a simple PHP script that references a style and root node used by the CMW engine.
 
+Root sites include:
+
+* ldjam.com
+* jammer.bio
+
 # API sites
 API sites are
 
