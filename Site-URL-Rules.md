@@ -19,6 +19,17 @@ The general configuration of a API site sees a `/v1/` folder (or `/v2/`, etc) co
 
 Root sites can also be API sites. In fact, most are.
 
+API sites include:
+
+* https://auth.ldjam.com
+* https://pusher.ldjam.com
+
+Hybrid API sites include:
+
+* https://ldjam.com
+* https://jammer.bio
+* https://theme.ldjam.com
+
 # Static Content
 Static Content URLs don't follow the above rules. Given a URL like the following:
 
