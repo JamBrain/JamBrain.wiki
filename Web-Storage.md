@@ -14,11 +14,15 @@ Web Storage is the HTML5 way to store data locally in the browser. It
 
 # Local Storage
 * Arguably the better of the two.
-* Data is written to disk.
+* Data is written to disk, so it's persistent.
 * Technically speaking, Local Storage may incur a slight cost to read or write, since a copy of the data needs to be saved to disk. But with modern computers and devices, it's unlikely one would even notice. In practice, it's still way quicker to read a local data versus data from the internet.
 
 # Session Storage
+* Data exists only in RAM.
+* Data is lost after the browser (tab?) is closed.
 
-TODO: Figure out the true lifetime of session storage on mobile. i.e. on mobile, you don't necessarily close your tabs, or your browser. It stays open for days.
+TODO: Figure out the true lifetime of session storage on mobile. i.e. on mobile, you don't necessarily close your tabs, or your browser. It could stay open for days.
 
-# When Storage runs out?
+# When is Storage forcefully purged?
+
+# What happens when Storage runs out?
