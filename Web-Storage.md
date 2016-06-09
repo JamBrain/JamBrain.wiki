@@ -1,6 +1,6 @@
-Web Storage is the HTML5 way to store data locally in the browser. It 
+Web Storage is the HTML5 way to store data locally in the browser.
 
-### Limitations
+### Overview
 * Two storage types:
   * Local Storage - Data is preserved. It will be available next time you open the browser
   * Session Storage - Data is lost when you close the browser
