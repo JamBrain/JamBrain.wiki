@@ -1,7 +1,9 @@
 Web Storage is 
 
-https://www.w3.org/TR/webstorage/
-https://en.wikipedia.org/wiki/Web_storage
+
+#### Resources
+* https://www.w3.org/TR/webstorage/
+* https://en.wikipedia.org/wiki/Web_storage
 
 
 # Local Storage
