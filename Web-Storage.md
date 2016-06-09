@@ -5,7 +5,7 @@ Web Storage is the HTML5 way to store data locally in the browser. It
   * Local Storage - Data is preserved. It will be available next time you open the browser
   * Session Storage - Data is lost when you close the browser
 * Roughly 5 MegaBytes per storage type (i.e. the limit includes key names, string lengths, etc). Some browsers do have more space, but in practice you should not expect more than this.
-* It's worth mentioning strings aren't necessarily 1 byte per character, so while the limit is quoted as 5 MB, 
+* It's worth mentioning strings aren't necessarily 1 byte per character, so while the limit is quoted as 5 MB, it's better to assume the limit is roughly 2.5 MB instead.
 
 ### Resources
 * W3 Spec: https://www.w3.org/TR/webstorage/
