@@ -1,13 +1,21 @@
-Web Storage is 
+Web Storage is the HTML5 way to store data locally in the browser. It 
 
+### Limitations
+* Two storage types:
+  * Local Storage - Data is preserved. It will be available next time you open the browser
+  * Session Storage - Data is lost when you close the browser
+* Roughly 5 MegaBytes per storage type (i.e. the limit includes key names, string lengths, etc). Some browsers do have more space, but in practice you should not expect more than this.
+* It's worth mentioning strings aren't necessarily 1 byte per character, so while the limit is quoted as 5 MB, 
 
-#### Resources
-* https://www.w3.org/TR/webstorage/
-* https://en.wikipedia.org/wiki/Web_storage
-
+### Resources
+* W3 Spec: https://www.w3.org/TR/webstorage/
+* Wikipedia's Summary: https://en.wikipedia.org/wiki/Web_storage
+* Mozilla's Documentation: https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
 
 # Local Storage
 
 # Session Storage
 
 TODO: Figure out the true lifetime of session storage on mobile. i.e. on mobile, you don't necessarily close your tabs, or your browser. It stays open for days.
+
+# What happens when you run out of Web Storage?
