@@ -4,8 +4,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 **NOTE**: This Wiki is about the **development** of these services. If you are a participant in a Ludum Dare, or a game jam hosted by us, you should refer to the official website.
 
-* Ludum Dare: [ludumdare.com](https://ludumdare.com)
-* Jammer: [jammer.vg](https://jammer.vg)
+* Ludum Dare Website: [ludumdare.com](https://ludumdare.com)
+* Jammer Website: [jammer.vg](https://jammer.vg)
 
 # Technologies Used
 * HTML5 and JavaScript
