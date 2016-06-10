@@ -1,1 +1,14 @@
-Welcome to the ludumdare wiki!
+Welcome to the Ludum Dare/Jammer Core Development Wiki.
+
+**Jammer Core** (formerly Starship Core) is 
+
+# Technologies Used
+* HTML5 and JavaScript
+* CSS (*)
+* PHP 7 with [APCu](apcu)
+* MariaDB 10
+* [OpenLiteSpeed](openlitespeed)
+* Vagrant, VirtualBox, Scotch/Box (See [DairyBox](/ludumdare/dairybox))
+
+# Getting Started
+* Style Guide
