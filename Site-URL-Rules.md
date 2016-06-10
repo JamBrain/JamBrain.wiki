@@ -1,4 +1,4 @@
-Internally Ludum Dare uses PHP. Combined with rewrite rules (Apache style), cleaner more natural URLs are created.
+Internally Starship uses PHP. Combined with rewrite rules (Apache style), cleaner more natural URLs are created.
 
 # Root sites
 Root sites are 
