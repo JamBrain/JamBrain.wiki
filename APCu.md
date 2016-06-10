@@ -14,7 +14,7 @@ It began as part of APC, an opcode cache and data store for PHP. But since Zend 
 * An `apcu_touch` function. It lets you set the TTL (Time to Live, i.e. expiration) of values. This is important for large values (i.e. several KB), that currently need to be overwritten any time you change the TTL.
 * Variants of all _read_ functions that can set the TTL. That way, you can eliminate the overhead of an extra function call. 
 
-# APCu Enhancement Project: Add apcu_touch
+# APCu Enhancement Project
 * Implement `apcu_touch`
 * Submit to APCu mainline
 
