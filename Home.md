@@ -1,6 +1,6 @@
 Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
-[**Jammer Core**](jammer-core) (formerly Starship Core) is at the center of the new Ludum Dare and Jammer family of websites. At that core are Jammer Accounts, which are presented in a variety of ways on the different websites.
+[**Jammer Core**](jammer-core) (formerly Starship Core) is at the center of the new Ludum Dare and Jammer family of websites. At that core are Jammer Accounts, which are presented in a variety of ways on the different web sites and services.
 
 # Technologies Used
 * HTML5 and JavaScript
@@ -17,7 +17,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * Style Guide
 
 # Web Services
-* [jammer.vg]()
-* ludumdare.com
-* jammer.bio
-* jammer.tv
+* [jammer.vg](jammer.vg)
+* [ludumdare.com](ludumdare.com)
+* [jammer.bio](jammer.bio)
+* [jammer.tv](jammer.tv)
+* ...
