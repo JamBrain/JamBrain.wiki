@@ -18,7 +18,7 @@ It began as part of APC, an opcode cache and data store for PHP. But since Zend 
 * Implement `apcu_touch`
 * Submit to APCu mainline
 
-Mike made a long winded ***cough*** request for `apcu_touch`, and the variant read functions.
+Mike made a long winded ****cough**** request for `apcu_touch`, and the variant read functions.
 
 https://github.com/krakjoe/apcu/issues/138
 
