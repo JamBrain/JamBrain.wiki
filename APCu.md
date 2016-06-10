@@ -7,3 +7,8 @@ It began as part of APC, an opcode cache and data store for PHP. But since Zend 
 
 # Limitations
 * Data is lost when the server reboots (or when PHP crashes)
+* Uses mutex locking to make it thread safe (which isn't actually a problem, just worth knowing it does provide some thread concurrency)
+
+# Wishlist
+* An `apcu_touch` function. Lets you set the TTL (Time to Live, i.e. expiration) of values. This is important for large values (i.e. several KB), that currently need to be overwritten any time you change the TTL.
+* Variants of all _read_ functions that can set the TTL. That way, you can eliminate the overhead of an extra function call. 
