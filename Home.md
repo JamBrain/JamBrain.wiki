@@ -2,6 +2,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 [**Jammer Core**](jammer-core) (formerly Starship Core) is at the center of the new Ludum Dare and Jammer family of websites. At that core are Jammer Accounts, which are presented in a variety of ways on the different web sites and services.
 
+**NOTE**: This Wiki is about the **development** of these services. If you are a participant in a Ludum Dare, or a game jam hosted by us, you should refer to that website and not here.
+
 # Technologies Used
 * HTML5 and JavaScript
 * CSS (*)
