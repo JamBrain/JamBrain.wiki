@@ -28,7 +28,6 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [jammer.bio](jammer.bio) - Your Jammer Bios and Profiles. Your personalized user pages.
 * [jammer.tv](jammer.tv) - Live streaming video of game jamming and game development.
 * [jam.mr and ldj.am](jam.mr-and-ldj.am) - URL shorteners.
-* ...
 
 ### Internal Services
 * [auth.jammer.vg](auth.jammer.vg) - Hub website authentication
