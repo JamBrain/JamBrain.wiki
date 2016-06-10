@@ -4,11 +4,22 @@ It began as part of APC, an opcode cache and data store for PHP. But since Zend 
 
 ### Resources
 * PHP Docs: http://php.net/manual/en/book.apcu.php
+* GitHub: https://github.com/krakjoe/apcu
 
 # Limitations
 * Data is lost when the server reboots (or when PHP crashes)
 * Uses mutex locking to make it thread safe (which isn't actually a problem, just worth knowing it does provide some thread concurrency)
 
 # Wishlist
-* An `apcu_touch` function. Lets you set the TTL (Time to Live, i.e. expiration) of values. This is important for large values (i.e. several KB), that currently need to be overwritten any time you change the TTL.
+* An `apcu_touch` function. It lets you set the TTL (Time to Live, i.e. expiration) of values. This is important for large values (i.e. several KB), that currently need to be overwritten any time you change the TTL.
 * Variants of all _read_ functions that can set the TTL. That way, you can eliminate the overhead of an extra function call. 
+
+# APCu Enhancement Project: Add apcu_touch
+* Implement `apcu_touch`
+* Submit to APCu mainline
+
+Mike made a long winded ***cough*** request for `apcu_touch`, and the variant read functions.
+
+https://github.com/krakjoe/apcu/issues/138
+
+In practice though, only `apcu_touch` is needed. This will provide a nice optimization to the code used by the frontend server, and any data mirror servers.
