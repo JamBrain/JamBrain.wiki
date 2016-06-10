@@ -8,6 +8,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * PHP 7 with [APCu](apcu)
 * MariaDB 10
 * [OpenLiteSpeed](openlitespeed)
+* ImageMagick and FFmpeg (*)
 * Vagrant, VirtualBox, Scotch/Box (See [DairyBox](/ludumdare/dairybox))
 
 # Getting Started
