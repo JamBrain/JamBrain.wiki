@@ -10,6 +10,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [OpenLiteSpeed](openlitespeed)
 * ImageMagick and FFmpeg (*)
 * Vagrant, VirtualBox, Scotch/Box (See [DairyBox](/ludumdare/dairybox))
+* Ubuntu
 
 # Getting Started
 * Overview
