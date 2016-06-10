@@ -1,0 +1,1 @@
+Jammer Core (previously Starship Core) is, as the name suggests, the shared common data used by Ludum Dare and the Jammer services. Jammer Core itself is not a website. Ludum Dare and many of the Jammer services are skins on top of the Jammer Core data.
