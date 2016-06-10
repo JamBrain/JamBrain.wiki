@@ -1,1 +1,1 @@
-Stub for Jammer Bio
+Jammer Bio is a specialized version of Jammer Core. It's a modified (simplified) version of Jammer Account user pages, presented like a portfolio. Like all Ludum Dare and Jammer services, Jammer Bio is free for anyone with an account. 
