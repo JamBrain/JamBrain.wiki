@@ -1,0 +1,1 @@
+Jammer Accounts are the common accounts used by the Ludum Dare and Jammer web services. Signing up for an account on the new Ludum Dare or Jammer VG creates your account. 
