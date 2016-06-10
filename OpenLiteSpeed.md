@@ -1,6 +1,6 @@
 OpenLiteSpeed is a web server from LiteSpeed Technologies. As the name suggests, it's the Open Source version of their product LiteSpeed.
 
-The live servers run OpenLiteSpeed instead of Apache, but for simplicity the toolchain uses Apache.
+The live servers run OpenLiteSpeed, but for simplicity the toolchain uses Apache.
 
 ### Overview
 * Faster with a lower memory footprint than Apache out-of-the-box
