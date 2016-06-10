@@ -4,7 +4,7 @@ The live servers run OpenLiteSpeed instead of Apache, but for simplicity the too
 
 ### Overview
 * Faster with a lower memory footprint than Apache out-of-the-box
-* Support for modern and next generation web technologies like HTTP/2 and GZIP out-of-the-box
+* Support for modern and next generation web technologies like HTTP/2 out-of-the-box
 * Apache compatible rewrite rules
 * Web UI for administration
 
