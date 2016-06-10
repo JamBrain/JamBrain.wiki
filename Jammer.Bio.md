@@ -1,0 +1,1 @@
+Jammer.Bio is a specialized reskin of Jammer Core. It's a modified (simplified) version of Jammer Account user pages, presented like a portfolio. Like all Jammer services, Jammer.Bio is free.
