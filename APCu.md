@@ -24,3 +24,5 @@ Mike made a long winded ****cough**** request for `apcu_touch`, and the variant 
 https://github.com/krakjoe/apcu/issues/138
 
 In practice though, only `apcu_touch` is needed. This will provide a nice optimization to the code used by the frontend server, and any data mirror servers.
+
+TIP: The `apc_cache_entry_t` datatype has a `ttl` member. Lock, then set that.
