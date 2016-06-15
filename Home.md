@@ -18,8 +18,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * Ubuntu
 
 # Getting Started
-* Overview
-* Style Guide
+* [Overview](Overview)
+* [Style Guide](Style Guide)
 
 # Web Services
 ### Primary and Core Services
