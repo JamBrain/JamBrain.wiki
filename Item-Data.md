@@ -2,8 +2,8 @@ At the core of
 
 * Item Data
 * Item Metadata
-* Item Statistics (abbreviated as "Stats")
-* Item Private Data
+* Item Statistics (abbreviated as "Stats") [Users Only]
+* Item Private Data [Users Only]
 
 It's worth noting that Users are Items, with a few extensions.
 
@@ -13,7 +13,7 @@ Item Data and Metadata are implicitly grouped together in the user facing API. S
 
 # Item Metadata
 
-# Item Statistics
+# Item Statistics [Users Only]
 Statistics are a special kind of Metadata. Since many subsystems rely on dates to know if data has been changed or invalidated, data that changes often is stored in Statistics instead.
 
 * Karma (Love)
@@ -22,7 +22,7 @@ Statistics are a special kind of Metadata. Since many subsystems rely on dates t
 * Number of Favourites
 * Number of Votes
 
-# Item Private Data
+# Item Private Data [Users Only]
 Blah
 
 * Authentication keys for 3rd party website (Twitch, Twitter)
@@ -30,3 +30,6 @@ Blah
 * Password Reset Activation Keys
 
 Passwords are stored separately, so they can be fully isolated if needed.
+
+# NOTES
+Though Statistics and Private are marked as "User Only", this is subject to change, if other entities find a reason to have this data. Fundamentally it is supported by all Items, but it's assumed it may only be useful to users.
