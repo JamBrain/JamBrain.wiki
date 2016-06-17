@@ -31,6 +31,6 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 ### Internal Services
 * [api.jammer.vg](api.jammer.vg) - Jammer Data API
-* [auth.jammer.vg](auth.jammer.vg) - Hub website authentication
-* [push.jammer.vg](push.jammer.vg) - Hub website uploading
+* [auth.jammer.vg](auth.jammer.vg) - Jammer User authentication
+* [push.jammer.vg](push.jammer.vg) - Jammer Data uploading
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
