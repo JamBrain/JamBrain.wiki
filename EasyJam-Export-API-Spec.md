@@ -1,3 +1,5 @@
+**NOTE:** This specification is out-of-date, and will be updated later. Sorry for the inconvenience.
+
 EasyJam is a specification for an Export format we can easily import in to the Ludum Dare games Database. Ludum Dare will also be providing EasyJam access to our Data.
 
 API Spec Version: **EasyJam v0.1 DRAFT** *
