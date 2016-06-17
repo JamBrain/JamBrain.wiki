@@ -1,3 +1,7 @@
+**NOTE:** The Wiki is under heavy development at the moment (June 2016). Some information may be incorrect or incomplete, so [my](/povrazor) apologies if you don't find what you're looking for. I'll have a communication group setup soon.
+
+***
+
 Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 [**Jammer Core**](jammer-core) (formerly Starship Core) is the center of the _new Ludum Dare_ and Jammer family of websites. At that core are Jammer Accounts, which are presented in a variety of ways on the different  services.
