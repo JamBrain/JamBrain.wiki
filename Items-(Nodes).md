@@ -1,4 +1,18 @@
-At the core of 
+Items (Nodes) are the fundamental data at the core of _. Items can be:
+
+* Posts
+* Pages
+* Games
+* Tools
+* Other Creations
+* Events
+* Other Jams
+* Proxies (internal features)
+* Users
+
+Items are hierarchical, making reference to either their parent item (node), or the null item (0).
+
+Items break down in to 
 
 * Item Data
 * Item Metadata
