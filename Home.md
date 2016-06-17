@@ -30,6 +30,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [jam.mr and ldj.am](jam.mr-and-ldj.am) - URL shorteners.
 
 ### Internal Services
+* [api.jammer.vg](api.jammer.vg) - Jammer Data API
 * [auth.jammer.vg](auth.jammer.vg) - Hub website authentication
 * [push.jammer.vg](push.jammer.vg) - Hub website uploading
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
