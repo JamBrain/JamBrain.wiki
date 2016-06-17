@@ -24,7 +24,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 # Web Services
 ### Primary and Core Services
 * [jammer.vg](jammer.vg) - The hub website.
-* [ludumdare.com](ludumdare.com) - Ludum Dare themed mirror of the hub website.
+* [ludumdare.com](ludumdare.com) - Ludum Dare themed skin of the hub website.
 * [jammer.bio](jammer.bio) - Your Jammer Bios and Profiles. Your personalized user pages.
 * [jammer.tv](jammer.tv) - Live streaming video of game jamming and game development.
 * [jam.mr and ldj.am](jam.mr-and-ldj.am) - URL shorteners.
