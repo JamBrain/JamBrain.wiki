@@ -7,12 +7,15 @@ Items (Nodes) are the fundamental data at the core of _. Items can be:
 * Other Creations
 * Events
 * Other Jams
+* Groups
 * Proxies (internal features)
 * Users
 
 Items are hierarchical, making reference to either their parent item (node), or the null item (0).
 
-Items break down in to 
+Items also have an author. The author isn't necessarily the owner of an item, or who has access to edit it, but rather just who created the page (for historic reasons). Permissions depend on the item type, and in some cases can be specifically configured.
+
+Items break down in to:
 
 * Item Data
 * Item Metadata
