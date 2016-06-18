@@ -1,6 +1,8 @@
 
-# ASUS Router with ASUSWRT
-If you have a current ASUS brand router, it may have ASUSWRT firmware installed (i.e. a fork of DD-WRT). If that's the case, you can temporarily modify the `/etc/hosts` file of the router to include some fake domain names that we will use for testing.
+# DD-WRT Router
+
+# ASUS "ASUSWRT" Router
+If you have a current ASUS brand router, then you may have an ASUSWRT based firmware installed. If that's the case, you can temporarily modify the `/etc/hosts` file of the router to include some fake domain names that we will use for testing.
 
 Go to `Administration->System` and enable Telnet access.
 
