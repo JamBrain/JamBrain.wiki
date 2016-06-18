@@ -9,10 +9,15 @@ Go to `Administration->System` and enable Telnet access.
 ```
 #!/bin/sh
 
-# TODO: Copy original /etc/hosts, but only if the copy doesn't exist
-
 SERVER_IP="192.168.48.48"
 
+# Copy original /etc/hosts, but only if the copy doesn't exist
+cp -n /etc/hosts /etc/hosts.original || true
+
+# Overwrite Hosts file
+cp /etc/hosts.original /etc/hosts
+
+# Our Additions
 echo "$SERVER_IP jammer.dev">>/etc/hosts
 echo "$SERVER_IP bio.jammer.dev">>/etc/hosts
 echo "$SERVER_IP host.jammer.dev">>/etc/hosts
@@ -28,6 +33,7 @@ echo "$SERVER_IP auth.ludumdare.dev">>/etc/hosts
 echo "$SERVER_IP push.ludumdare.dev">>/etc/hosts
 echo "$SERVER_IP theme.ludumdare.dev">>/etc/hosts
 
+# Restart DNSMasq (to reload hosts file)
 killall -HUP dnsmasq
 ```
 
