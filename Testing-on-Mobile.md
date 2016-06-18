@@ -10,7 +10,7 @@ Use either `vi` or `cat >` to create a shell script `/etc/set-server.sh`
 #!/bin/sh
 
 if [[ $# -eq 0 ]] ; then
-    echo 'Usage: $0 ip-address-of-server'
+    echo "Usage: $0 ip-address-of-server"
     exit 0
 fi
 
