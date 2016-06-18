@@ -1,3 +1,36 @@
+### Step 1. 
+Open up `Vagrantfile` in your DairyBox root folder.
+
+Uncomment this line (i.e. remove the `#`).
+
+```
+#	config.vm.network "public_network"
+```
+
+Suspend and start the VM.
+
+```
+vagrant suspend
+vagrant up
+```
+
+When prompted, select the Ethernet interface.
+
+Now use the info script to check what the IP address of the public interface is.
+
+```
+./info.sh
+```
+
+This is typically `Eth2`.
+
+You can punch the IP address in to either your local browser or the browser of your mobile device to see the website. Do note, it may take some time before it resolves, so be patient.
+
+More Details: https://github.com/ludumdare/dairybox#public-server
+
+***
+
+In some cases, it may be possible to use a real domain name from your remote devices.
 
 # ASUS "ASUSWRT" Router
 If you have a current ASUS brand router, then you may have an ASUSWRT based firmware installed. If that's the case, you can temporarily modify the `/etc/hosts` file of the router to include some fake domain names that we will use for testing.
@@ -39,6 +72,8 @@ echo "$1 theme.ludumdare.dev">>/etc/hosts
 # Restart DNSMasq (to reload hosts file)
 killall -HUP dnsmasq
 ```
+
+The `set-server.sh` script can be used to 
 
 TODO: figure out how to tweak the above script so it can be run as the `asusware/.asusrouter` script on a USB key.
 
