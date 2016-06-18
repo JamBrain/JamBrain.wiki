@@ -27,6 +27,7 @@ echo "$SERVER_IP api.ludumdare.local">>/etc/hosts
 echo "$SERVER_IP auth.ludumdare.local">>/etc/hosts
 echo "$SERVER_IP push.ludumdare.local">>/etc/hosts
 echo "$SERVER_IP theme.ludumdare.local">>/etc/hosts
+
 killall -HUP dnsmasq
 ```
 
