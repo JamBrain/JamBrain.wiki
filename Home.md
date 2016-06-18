@@ -42,15 +42,15 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
 
 ### Debugging
-For debug purposes, once you've started DairyBox on your local machine, you can access the website running on your local machine using these alternative domain names:
-* jammer.work - **jammer.vg**
-* bio.jammer.work - **jammer.bio**
-* api.jammer.work - **api.jammer.vg**
-* auth.jammer.work - **auth.jammer.vg**
-* push.jammer.work - **push.jammer.vg**
-* ludumdare.org - **ludumdare.com**
-* api.ludumdare.org - **api.ludumdare.com**
-* auth.ludumdare.org - **auth.ludumdare.com**
-* push.ludumdare.org - **push.ludumdare.com**
+For debugging, once you've started DairyBox on your local machine, you can access the local website using these alternative domain names, no hosts file changes required:
+* **jammer.work** = jammer.vg
+* **bio.jammer.work** = jammer.bio
+* **api.jammer.work** = api.jammer.vg
+* **auth.jammer.work** = auth.jammer.vg
+* **push.jammer.work** = push.jammer.vg
+* **ludumdare.org** = ludumdare.com
+* **api.ludumdare.org** = api.ludumdare.com
+* **auth.ludumdare.org** = auth.ludumdare.com
+* **push.ludumdare.org** = push.ludumdare.com
 
 **NOTE:** These will only work on the local machine. They will not work with other devices on your local network. They map to **192.168.48.48**, the same IP address as your virtual machine running on your local machine.
