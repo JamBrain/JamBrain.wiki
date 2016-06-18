@@ -37,8 +37,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 ### Internal Services
 * [api.jammer.vg](api.jammer.vg) - Jammer Data API
-* [auth.jammer.vg](auth.jammer.vg) - Jammer User authentication
-* [push.jammer.vg](push.jammer.vg) - Jammer Data uploading
+* [auth.jammer.vg](api.jammer.vg) - Jammer User authentication
+* [push.jammer.vg](api.jammer.vg) - Jammer Data uploading
 
 **NOTE:** `ludumdare.com` has these same services available. `jammer.bio` has only `api`.
 
