@@ -33,7 +33,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [jammer.tv](jammer.tv) - Live streaming video of game jamming and game development.
 * [jam.mr and ldj.am](jam.mr-and-ldj.am) - URL shorteners.
 
-**NOTE:** The WIP version of **ludumdare.com** is actually at [ldjam.com](http://ldjam.com).
+**NOTE:** While in development, **ludumdare.com** is hosted on [ldjam.com](http://ldjam.com).
 
 ### Internal Services
 * [api.jammer.vg](api.jammer.vg) - Jammer Data API
