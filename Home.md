@@ -65,3 +65,5 @@ For debugging, once you've started DairyBox on your local machine, you can acces
 * **push.ludumdare.org** = push.ludumdare.com
 
 **NOTE:** These will only work on the local machine. They will not work with other devices on your local network. They map to **192.168.48.48**, the same IP address as your virtual machine running on your local machine.
+
+To test using mobile devices, see [Testing on Mobile](testing-on-mobile).
