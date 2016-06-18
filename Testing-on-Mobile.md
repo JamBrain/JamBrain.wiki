@@ -73,9 +73,11 @@ echo "$1 theme.ludumdare.dev">>/etc/hosts
 killall -HUP dnsmasq
 ```
 
-The `set-server.sh` script can be used to 
+Pass the IP address you want to associate the `jammer.dev` and `ludumdare.dev` domains to the `set-server.sh` script.
 
-TODO: figure out how to tweak the above script so it can be run as the `asusware/.asusrouter` script on a USB key.
+**TODO:** Figure out if there's something that should be run as the `asusware/.asusrouter` script on a USB key to make this nicer. Some sort of RPC? 
+
+Alternatively, set up a custom script in the repos that Telnet's in to the router (given the router IP, username, password, and desired server IP) and runs this script or these commands. Then set it up as a startup script for the Vagrant box, so any time a vagrant box with a public interface goes up, it runs this script (assuming you have an ASUS router, and configure a config file for it).
 
 ### References
 * http://irq5.io/2012/12/10/hacking-functionality-into-asuswrt-routers/
