@@ -1,7 +1,7 @@
 
-## Authentication Keys
+## Authentication/Session Keys
 ```
-"A|user_id|login_timestamp" = Unique Hash;
+"A|user_id|session_timestamp" = Unique Hash;
 ```
 
 ## Item Keys
