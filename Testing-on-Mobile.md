@@ -36,7 +36,6 @@ echo "$SERVER_IP theme.ludumdare.dev">>/etc/hosts
 # Restart DNSMasq (to reload hosts file)
 killall -HUP dnsmasq
 ```
-When finished, push `CTRL+D` to save the file.
 
 TODO: figure out how to tweak the above script so it can be run as the `asusware/.asusrouter` script on a USB key.
 
