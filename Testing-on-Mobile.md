@@ -9,7 +9,10 @@ Use either `vi` or `cat >` to create a shell script `/etc/set-server.sh`
 ```sh
 #!/bin/sh
 
-SERVER_IP="192.168.48.48"
+if [[ $# -eq 0 ]] ; then
+    echo 'Usage: $0 ip-address-of-server'
+    exit 0
+fi
 
 # Copy original /etc/hosts, but only if the copy doesn't exist
 cp -n /etc/hosts /etc/hosts.original || true
@@ -18,20 +21,20 @@ cp -n /etc/hosts /etc/hosts.original || true
 cp /etc/hosts.original /etc/hosts
 
 # Our Additions
-echo "$SERVER_IP jammer.dev">>/etc/hosts
-echo "$SERVER_IP bio.jammer.dev">>/etc/hosts
-echo "$SERVER_IP host.jammer.dev">>/etc/hosts
-echo "$SERVER_IP api.jammer.dev">>/etc/hosts
-echo "$SERVER_IP auth.jammer.dev">>/etc/hosts
-echo "$SERVER_IP push.jammer.dev">>/etc/hosts
-echo "$SERVER_IP static.jam.dev">>/etc/hosts
-echo "$SERVER_IP status.ludumdare.dev">>/etc/hosts
+echo "$1 jammer.dev">>/etc/hosts
+echo "$1 bio.jammer.dev">>/etc/hosts
+echo "$1 host.jammer.dev">>/etc/hosts
+echo "$1 api.jammer.dev">>/etc/hosts
+echo "$1 auth.jammer.dev">>/etc/hosts
+echo "$1 push.jammer.dev">>/etc/hosts
+echo "$1 static.jam.dev">>/etc/hosts
+echo "$1 status.ludumdare.dev">>/etc/hosts
 
-echo "$SERVER_IP ludumdare.dev">>/etc/hosts
-echo "$SERVER_IP api.ludumdare.dev">>/etc/hosts
-echo "$SERVER_IP auth.ludumdare.dev">>/etc/hosts
-echo "$SERVER_IP push.ludumdare.dev">>/etc/hosts
-echo "$SERVER_IP theme.ludumdare.dev">>/etc/hosts
+echo "$1 ludumdare.dev">>/etc/hosts
+echo "$1 api.ludumdare.dev">>/etc/hosts
+echo "$1 auth.ludumdare.dev">>/etc/hosts
+echo "$1 push.ludumdare.dev">>/etc/hosts
+echo "$1 theme.ludumdare.dev">>/etc/hosts
 
 # Restart DNSMasq (to reload hosts file)
 killall -HUP dnsmasq
