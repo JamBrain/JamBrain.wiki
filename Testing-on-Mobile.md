@@ -7,10 +7,10 @@ Uncomment this line (i.e. remove the `#`).
 #	config.vm.network "public_network"
 ```
 
-Suspend and start the VM.
+Shut down and start the VM.
 
 ```
-vagrant suspend
+vagrant halt
 vagrant up
 ```
 
