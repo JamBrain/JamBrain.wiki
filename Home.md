@@ -33,8 +33,25 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [jammer.tv](jammer.tv) - Live streaming video of game jamming and game development.
 * [jam.mr and ldj.am](jam.mr-and-ldj.am) - URL shorteners.
 
+**NOTE:** The WIP version of **ludumdare.com** is actually at [ldjam.com](http://ldjam.com).
+
 ### Internal Services
 * [api.jammer.vg](api.jammer.vg) - Jammer Data API
 * [auth.jammer.vg](auth.jammer.vg) - Jammer User authentication
 * [push.jammer.vg](push.jammer.vg) - Jammer Data uploading
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
+
+### Debugging
+For debug purposes, once you've started DairyBox on your local machine, you can access the website running on your local machine using these alternative domain names:
+* jammer.work - **jammer.vg**
+* bio.jammer.work - **jammer.bio**
+* api.jammer.work - **api.jammer.vg**
+* auth.jammer.work - **auth.jammer.vg**
+* push.jammer.work - **push.jammer.vg**
+
+* ludumdare.org - **ludumdare.com**
+* api.ludumdare.org - **api.ludumdare.com**
+* auth.ludumdare.org - **auth.ludumdare.com**
+* push.ludumdare.org - **push.ludumdare.com**
+
+**NOTE:** These will only work on the local machine. They will not work with other devices on your local network. They map to **192.168.48.48**, the same IP address as your virtual machine running on your local machine.
