@@ -42,7 +42,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
 
 ### Debugging
-For debugging, once you've started DairyBox on your local machine, you can access the local website using these alternative domain names, no hosts file changes required:
+For debugging, once you've started DairyBox on your local machine, you can access the local website using these alternative domain names, no `/etc/hosts` file changes required:
 * **jammer.work** = jammer.vg
 * **bio.jammer.work** = jammer.bio
 * **api.jammer.work** = api.jammer.vg
