@@ -15,7 +15,6 @@ if [[ $# -eq 0 ]] ; then
 fi
 
 # Copy original /etc/hosts, but only if the copy doesn't exist
-#cp -n /etc/hosts /etc/hosts.original || true
 [ ! -e "/etc/hosts.original" ] && cp /etc/hosts /etc/hosts.original
 
 # Overwrite Hosts file
