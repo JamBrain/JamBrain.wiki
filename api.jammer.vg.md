@@ -8,8 +8,8 @@ All APIs are version 1, and can be accessed via `api.jammer.vg/v1`.
 * `/note` - Get/Set Notes. I.e. Comments and Messages.
 * `/love` - Get/Set Love. I.e. Item and Note karma. Likes.
 * `/star` - Get/Set Stars. I.e. Bookmarks, Favourites, what to Watch, who you Follow.
+* `/stat` - Get server status.
 * `/user` - Do user Authentication, Registration, Password Reset. :memo:
 * `/up` - Upload files (images). :memo:
-* `/status` - Get server status.
 
 **NOTE:** `/user` and `/up` may eventually be isolated on the `auth` and `push` subdomains. At this time, for simplicity, both subdomains are mirrors of the `api` subdomain.
