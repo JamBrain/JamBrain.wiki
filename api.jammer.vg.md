@@ -8,3 +8,4 @@ Stub for API
 * `/v1/star` - Get/Set Stars. I.e. Bookmarks, Favourites, what to Watch, who you Follow.
 * `/v1/user` - Do user Authentication, Registration.
 * `/v1/up` - Upload files (images).
+* `/v1/status` - Get server status.
