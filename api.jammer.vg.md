@@ -10,4 +10,4 @@ Stub for API
 * `/v1/up` - Upload files (images). **(*)**
 * `/v1/status` - Get server status.
 
-**NOTE:** `/user` and `/up` may eventually be isolated on the `auth` and `push` subdomains. At this time, both subdomains are mirrors of the `api` subdomain.
+**NOTE:** `/user` and `/up` may eventually be isolated on the `auth` and `push` subdomains. At this time, for simplicity, both subdomains are mirrors of the `api` subdomain.
