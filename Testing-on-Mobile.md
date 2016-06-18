@@ -6,7 +6,7 @@ Go to `Administration->System` and enable Telnet access.
 
 
 
-```
+```sh
 #!/bin/sh
 
 SERVER_IP="192.168.48.48"
