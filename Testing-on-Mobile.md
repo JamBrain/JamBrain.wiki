@@ -14,7 +14,7 @@ vagrant halt
 vagrant up
 ```
 
-When prompted, select the Ethernet interface.
+When prompted, select the 1st interface (wlan0 ?).
 
 Now use the info script to check what the IP address of the public interface is.
 
