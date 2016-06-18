@@ -1,13 +1,14 @@
 
 ## Authentication Keys
 ```
-"A|SESSION_UNIQUE|USER_ID" = Unique Hash;
+"A|USER_ID|LOGIN_TIMESTAMP" = Unique Hash;
 ```
 
 ## Item Keys
 ```
-"I|ITEM_ID|DATA" = Item Data + Item Metadata;
-"I|ITEM_ID|TIME" = Item Last Changed Timestamp;
+"I|ITEM_ID|D" = Item data + Item metadata;
+"I|ITEM_ID|T" = Item timestamp of last change;
+"I|ITEM_ID|S" = Item statistical data;
 ```
 
 ## User Keys
