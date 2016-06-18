@@ -13,20 +13,20 @@ Go to `Administration->System` and enable Telnet access.
 
 SERVER_IP="192.168.48.48"
 
-echo "$SERVER_IP jammer.local">>/etc/hosts
-echo "$SERVER_IP bio.jammer.local">>/etc/hosts
-echo "$SERVER_IP host.jammer.local">>/etc/hosts
-echo "$SERVER_IP api.jammer.local">>/etc/hosts
-echo "$SERVER_IP auth.jammer.local">>/etc/hosts
-echo "$SERVER_IP push.jammer.local">>/etc/hosts
-echo "$SERVER_IP static.jam.local">>/etc/hosts
-echo "$SERVER_IP status.ludumdare.local">>/etc/hosts
+echo "$SERVER_IP jammer.dev">>/etc/hosts
+echo "$SERVER_IP bio.jammer.dev">>/etc/hosts
+echo "$SERVER_IP host.jammer.dev">>/etc/hosts
+echo "$SERVER_IP api.jammer.dev">>/etc/hosts
+echo "$SERVER_IP auth.jammer.dev">>/etc/hosts
+echo "$SERVER_IP push.jammer.dev">>/etc/hosts
+echo "$SERVER_IP static.jam.dev">>/etc/hosts
+echo "$SERVER_IP status.ludumdare.dev">>/etc/hosts
 
-echo "$SERVER_IP ludumdare.local">>/etc/hosts
-echo "$SERVER_IP api.ludumdare.local">>/etc/hosts
-echo "$SERVER_IP auth.ludumdare.local">>/etc/hosts
-echo "$SERVER_IP push.ludumdare.local">>/etc/hosts
-echo "$SERVER_IP theme.ludumdare.local">>/etc/hosts
+echo "$SERVER_IP ludumdare.dev">>/etc/hosts
+echo "$SERVER_IP api.ludumdare.dev">>/etc/hosts
+echo "$SERVER_IP auth.ludumdare.dev">>/etc/hosts
+echo "$SERVER_IP push.ludumdare.dev">>/etc/hosts
+echo "$SERVER_IP theme.ludumdare.dev">>/etc/hosts
 
 killall -HUP dnsmasq
 ```
