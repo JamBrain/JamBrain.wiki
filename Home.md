@@ -45,6 +45,8 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 ### Static Files
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
 
+In contrast to the internal services, static files are stored on a separate domain. This is to avoid extra cookies being sent with every request.
+
 ### Debugging
 For debugging, once you've started DairyBox on your local machine, you can access the local website using these alternative domain names, no `/etc/hosts` file changes required:
 
