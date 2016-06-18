@@ -1,6 +1,4 @@
 
-# DD-WRT Router
-
 # ASUS "ASUSWRT" Router
 If you have a current ASUS brand router, then you may have an ASUSWRT based firmware installed. If that's the case, you can temporarily modify the `/etc/hosts` file of the router to include some fake domain names that we will use for testing.
 
@@ -50,3 +48,6 @@ TODO: figure out how to tweak the above script so it can be run as the `asusware
 * https://www.dd-wrt.com/wiki/index.php/DNSMasq_Local_Network
 * Use `cat > filename.txt` to let you write a file w/o an editor, `CTRL+D` to save.
 * http://stackoverflow.com/questions/7013137/automating-telnet-session-using-bash-scripts
+
+# DD-WRT Router
+* dnsmasq
