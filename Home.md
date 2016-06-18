@@ -39,15 +39,24 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [api.jammer.vg](api.jammer.vg) - Jammer Data API
 * [auth.jammer.vg](auth.jammer.vg) - Jammer User authentication
 * [push.jammer.vg](push.jammer.vg) - Jammer Data uploading
+
+**NOTE:** `ludumdare.com` has these same services available. `jammer.bio` has only `api`.
+
+### Static Files
 * [static.jam.vg](static.jam.vg) - Static files used across Jammer Core services.
 
 ### Debugging
 For debugging, once you've started DairyBox on your local machine, you can access the local website using these alternative domain names, no `/etc/hosts` file changes required:
+
+#### Jammer
 * **jammer.work** = jammer.vg
 * **bio.jammer.work** = jammer.bio
 * **api.jammer.work** = api.jammer.vg
 * **auth.jammer.work** = auth.jammer.vg
 * **push.jammer.work** = push.jammer.vg
+* **static.jammer.work** = static.jam.vg
+
+#### Ludum Dare
 * **ludumdare.org** = ludumdare.com
 * **api.ludumdare.org** = api.ludumdare.com
 * **auth.ludumdare.org** = auth.ludumdare.com
