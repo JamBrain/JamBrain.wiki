@@ -48,7 +48,6 @@ For debug purposes, once you've started DairyBox on your local machine, you can 
 * api.jammer.work - **api.jammer.vg**
 * auth.jammer.work - **auth.jammer.vg**
 * push.jammer.work - **push.jammer.vg**
-
 * ludumdare.org - **ludumdare.com**
 * api.ludumdare.org - **api.ludumdare.com**
 * auth.ludumdare.org - **auth.ludumdare.com**
