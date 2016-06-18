@@ -44,3 +44,4 @@ TODO: figure out how to tweak the above script so it can be run as the `asusware
 * http://mycyberuniverse.com/linux/full-controling-the-asus-router-via-command-line.html
 * https://www.dd-wrt.com/wiki/index.php/DNSMasq_Local_Network
 * Use `cat > filename.txt` to let you write a file w/o an editor, `CTRL+D` to save.
+* http://stackoverflow.com/questions/7013137/automating-telnet-session-using-bash-scripts
