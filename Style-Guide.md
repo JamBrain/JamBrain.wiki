@@ -13,14 +13,15 @@ if ( statement ) {
 
 ### Function Naming
 ```
-function ns_TheAction() {
+function ns_SubjectTheAction() {
 }
 ```
-* `ns` - Namespace
-* `TheAction` - What it's doing
+* `ns` - One word (or abbreviation) namespace
+* `Subject` - One word Subject, the thing we're doing something about.
+* `TheAction` - Specifically what we're doing.
 
 #### On Reading Order
-* `SubjectAction` - 
+* `SubjectTheAction` - 
 * `IsBlah` - If it has something, or something is true. **Always boolean.**
 * `HasBlah` - If it has something (member, status). **Always boolean.**
 
