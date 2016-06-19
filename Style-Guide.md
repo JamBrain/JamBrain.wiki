@@ -21,11 +21,20 @@ function ns_SubjectTheAction() {
 * `TheAction` - Specifically what we're doing.
 
 #### On Reading Order
-* `SubjectTheAction` - 
+* `user_Get()`
+* `user_Set()`
+* `user_Add()`
+* `user_Remove()`
+* `user_PasswordHash()`
+* `user_PasswordVerify()`
+* `user_StrikeGet()`
+* `user_StrikeAdd()`
+* `user_StrikeRemove()`
 
 The only exception are questions. Questions **must** return a boolean.
-* `IsSubject` - If it has something, or something is true.
+* `IsSubjectQuestion` - If it has something, or something is true.
 * `HasSubject` - If it has something (member, status).
+* `DoesSubjectQuestion` - If something needs to happen.
 
 # PHP Style
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
