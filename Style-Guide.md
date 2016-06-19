@@ -2,7 +2,7 @@ Many languages. Many styles.
 
 # Common Styles
 ### Tabs, not spaces
-Unless it's Markdown, prefer tabs not spaces.
+Unless it's Markdown, prefer tabs not spaces. Each tab is 4 spaces wide.
 
 ### K&R Brackets
 ```
