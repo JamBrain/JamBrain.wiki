@@ -39,7 +39,9 @@ Things to consider:
   * http://getbem.com/naming/
   * https://css-tricks.com/bem-101/
 * RSCSS :+1: 
+  * `.search-form {}  .search-form.-variant {}  ._helper {}`
   * https://github.com/rstacruz/rscss 
 * ECSS
+  * `.ns-ModuleName_Component-variant {}`
   * http://ecss.io/slides1
   * https://benfrain.com/blog/
