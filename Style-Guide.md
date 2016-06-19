@@ -11,6 +11,14 @@ if ( statement ) {
 }
 ```
 
+### Function Naming
+```
+function ns_TheAction() {
+}
+```
+* `ns` - Namespace
+* `TheAction` - What it's doing
+
 # PHP Style
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
 
