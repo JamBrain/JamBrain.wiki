@@ -22,8 +22,10 @@ function ns_SubjectTheAction() {
 
 #### On Reading Order
 * `SubjectTheAction` - 
-* `IsBlah` - If it has something, or something is true. **Always boolean.**
-* `HasBlah` - If it has something (member, status). **Always boolean.**
+
+The only exception are questions. Questions **must** return a boolean.
+* `IsSubject` - If it has something, or something is true.
+* `HasSubject` - If it has something (member, status).
 
 # PHP Style
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
