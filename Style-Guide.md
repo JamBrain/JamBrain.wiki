@@ -36,6 +36,7 @@ if ( defined("MY_CONSTANT") ) {
 Things to consider:
 * http://codeguide.co/#css
 * BEM
+  * `.btn {}  .btn--element {}  .btn--modifier {}`
   * http://getbem.com/naming/
   * https://css-tricks.com/bem-101/
 * RSCSS :+1: 
