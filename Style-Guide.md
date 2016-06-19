@@ -17,7 +17,7 @@ function ns_SubjectTheAction() {
 }
 ```
 * `ns` - One word (or abbreviation) namespace
-* `Subject` - One word Subject, the thing we're doing something about.
+* `Subject` - One word Subject (unless the namespace is specific enough), the thing we're doing something about.
 * `TheAction` - Specifically what we're doing.
 
 #### On Reading Order
