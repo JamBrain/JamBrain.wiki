@@ -75,7 +75,7 @@ Things to consider:
   * http://getbem.com/naming/
   * https://css-tricks.com/bem-101/
 * RSCSS :+1: 
-  * `.search-form {}  .search-form .-variant {}  ._helper {}`
+  * `.search-form {}  .search-form .-variant {}  .search-form > .button {}  ._helper {}`
   * http://rscss.io/
   * https://github.com/rstacruz/rscss 
 * ECSS
