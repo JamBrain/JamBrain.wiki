@@ -26,6 +26,9 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
+Things to consider:
+* https://google.github.io/styleguide/javascriptguide.xml
+
 # CSS Style
 
 * CSS 3 and/or 4 (via a preprocessor)
@@ -41,15 +44,19 @@ Things to consider:
   * https://css-tricks.com/bem-101/
 * RSCSS :+1: 
   * `.search-form {}  .search-form .-variant {}  ._helper {}`
+  * http://rscss.io/
   * https://github.com/rstacruz/rscss 
 * ECSS
   * `.ns-ModuleName_Component-variant {}`
   * http://ecss.io/slides1
   * https://benfrain.com/blog/
+* ITCSS
+  * https://speakerdeck.com/dafed/managing-css-projects-with-itcss#49
 
 Desired Featueres:
 * Variables
   * CSS 4: `--myvariable: value; var(--myvariable)`
+    * https://developers.google.com/web/updates/2016/02/css-variables-why-should-you-care?hl=en
   * Less: `@myvariable: value; @myvariable`
     * http://lesscss.org/
   * Sass: `$myvariable: value; $myvariable`
