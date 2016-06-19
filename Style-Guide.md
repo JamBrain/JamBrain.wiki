@@ -21,12 +21,17 @@ function ns_SubjectTheAction() {
 * `TheAction` - Specifically what we're doing.
 
 #### On Reading Order
+##### Users
 * `user_Get()`
 * `user_Set()`
 * `user_Add()`
 * `user_Remove()`
+
+##### User Passwords
 * `user_PasswordHash()`
 * `user_PasswordVerify()`
+
+##### User Strikes
 * `user_StrikeGet()`
 * `user_StrikeAdd()`
 * `user_StrikeRemove()`
