@@ -23,6 +23,7 @@ function ns_SubjectTheAction() {
 #### On Reading Order
 ##### Users
 * `user_Get()`
+* `user_GetByMail()`
 * `user_Set()`
 * `user_Add()`
 * `user_Remove()`
