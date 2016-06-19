@@ -46,3 +46,13 @@ Things to consider:
   * `.ns-ModuleName_Component-variant {}`
   * http://ecss.io/slides1
   * https://benfrain.com/blog/
+
+Desired Featueres:
+* Variables
+  * CSS 4: `--myvariable: value;`
+  * Less: `@myvariable: value`
+  * Sass: `$myvariable: value`
+  * PHP: `$myvariable = "value"; <?=$myvariable?>`
+* Nesting
+* Mixins?
+  * Undecided how actually important this is, given that CSS is easier to understand if everything you care about is in one place (i.e. what nesting would allow).
