@@ -49,9 +49,11 @@ Things to consider:
 
 Desired Featueres:
 * Variables
-  * CSS 4: `--myvariable: value;`
-  * Less: `@myvariable: value`
-  * Sass: `$myvariable: value`
+  * CSS 4: `--myvariable: value; var(--myvariable)`
+  * Less: `@myvariable: value; @myvariable`
+    * http://lesscss.org/
+  * Sass: `$myvariable: value; $myvariable`
+    * http://sass-lang.com/
   * PHP: `$myvariable = "value"; <?=$myvariable?>`
 * Nesting
 * Mixins?
