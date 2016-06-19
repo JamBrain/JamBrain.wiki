@@ -28,7 +28,8 @@ if ( defined("MY_CONSTANT") ) {
 
 # CSS Style
 
-* CSS 3: https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(Cascading_Style_Sheets)
+* CSS 3 and/or 4 (via a preprocessor)
+  * https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(Cascading_Style_Sheets)
 * PostCSS: https://github.com/postcss/postcss
   * AutoPrefixer
 
@@ -39,3 +40,6 @@ Things to consider:
   * https://css-tricks.com/bem-101/
 * RSCSS :+1: 
   * https://github.com/rstacruz/rscss 
+* ECSS
+  * http://ecss.io/slides1
+  * https://benfrain.com/blog/
