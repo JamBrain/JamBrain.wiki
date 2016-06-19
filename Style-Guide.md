@@ -34,6 +34,7 @@ function ns_SubjectTheAction() {
 
 ##### User Strikes
 * `user_StrikeGet()`
+* `user_StrikeGetByUserId()`
 * `user_StrikeAdd()`
 * `user_StrikeRemove()`
 
