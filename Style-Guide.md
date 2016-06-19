@@ -96,5 +96,7 @@ Desired Featueres:
     * http://sass-lang.com/
   * PHP: `$myvariable = "value"; <?=$myvariable?>`
 * Nesting
+  * http://tabatkins.github.io/specs/css-nesting/
+  * The & selector (parent)
 * Mixins?
   * Undecided how actually important this is, given that CSS is easier to understand if everything you care about is in one place (i.e. what nesting would allow).
