@@ -95,6 +95,7 @@ Desired Featueres:
     * Variables can be declared **anywhere** in a file. 
     * If the same name is used multiple times, the last value is used.
       * https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
+    * Made in JS, so can literally be included in your web code and run live right in the browser
   * Sass: `$myvariable: value; $myvariable`
     * http://sass-lang.com/
     * Variables must be declared before they are used
