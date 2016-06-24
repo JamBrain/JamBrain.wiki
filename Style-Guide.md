@@ -92,7 +92,8 @@ Desired Featueres:
     * https://developers.google.com/web/updates/2016/02/css-variables-why-should-you-care?hl=en
   * Less: `@myvariable: value; @myvariable`
     * http://lesscss.org/
-    * Variables can be declared anywhere in a file. If the same name is used multiple times, the last value is used.
+    * Variables can be declared **anywhere** in a file. 
+    * If the same name is used multiple times, the last value is used.
       * https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
   * Sass: `$myvariable: value; $myvariable`
     * http://sass-lang.com/
