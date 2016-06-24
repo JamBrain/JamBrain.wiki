@@ -92,11 +92,13 @@ Desired Featueres:
     * https://developers.google.com/web/updates/2016/02/css-variables-why-should-you-care?hl=en
   * Less: `@myvariable: value; @myvariable`
     * http://lesscss.org/
-    * NOTE: Less is Declarative like CSS
+    * Variables can be declared anywhere in a file. If the same name is used multiple times, the last value is used.
       * https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
   * Sass: `$myvariable: value; $myvariable`
     * http://sass-lang.com/
+    * Variables must be declared before they are used
   * PHP: `$myvariable = "value"; <?=$myvariable?>`
+    * Variables must be declared before they are used
 * Nesting
   * http://tabatkins.github.io/specs/css-nesting/
   * The & selector (parent)
