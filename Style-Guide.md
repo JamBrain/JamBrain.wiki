@@ -107,3 +107,7 @@ Desired Featueres:
   * The & selector (parent)
 * Mixins?
   * Undecided how actually important this is, given that CSS is easier to understand if everything you care about is in one place (i.e. what nesting would allow).
+
+References:
+* Sass vs. Less: https://gist.github.com/chriseppstein/674726
+  * NOTE: This _was_ a decent comparison, but it's years out-of-date. Claims some features are unsupported by Less, which is not the case.
