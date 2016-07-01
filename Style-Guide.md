@@ -91,6 +91,19 @@ Like function namespaces, CSS class namespaces should be added via a prefix and 
 
 With the exception of helpers, this is the only other time underscores are used.
 
+## Why LESS and not SASS/SCSS?
+Current versions of LESS and SASS are functionally the same. There isn't much left you can do with one but not the other. Performance is good for both. SASS (SCSS) tends to be more popular, in part because of Ruby. LibSASS
+
+There are a few aspects of LESS' design that 
+
+#### LESS is more like CSS
+
+https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
+
+Features in LESS look more like extensions to CSS. Conditionals, they look and act a bit like how media queries work.
+
+How SASS handles loops, branching, and variable scope is more like programming
+
 ***
 Ignore this
 
