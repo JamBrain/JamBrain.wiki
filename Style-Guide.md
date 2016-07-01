@@ -43,6 +43,11 @@ The only exception are questions. Questions **must** return a boolean.
 * `HasSubject` - If it has something (member, status).
 * `DoesSubjectQuestion` - If something needs to happen.
 
+#### Object overuse
+Contrary to popular belief, everything doesn't need to be an object. Often you only every need one of something (i.e. a singleton). Some tasks are only ever run once. Why is it necessary to construct an object, run the action, then destroy it? Why not just hide all that.
+
+
+
 # PHP Style
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
 
