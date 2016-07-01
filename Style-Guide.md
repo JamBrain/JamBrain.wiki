@@ -43,7 +43,7 @@ The only exception are questions. Questions **must** return a boolean.
 * `HasSubject` - If it has something (member, status).
 * `DoesSubjectQuestion` - If something needs to happen.
 
-#### Object overuse
+### Object overuse
 Contrary to popular belief, everything doesn't need to be an object. Often you only every need one of something (i.e. a singleton). Some tasks are only ever run once. Why is it necessary to construct an object, run the action, then destroy it? Sometimes it is necessary, due to libraries used. But whenever possible, consider simplifying an action to a simple function call.
 
 
