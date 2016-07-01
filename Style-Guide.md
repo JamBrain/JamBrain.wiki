@@ -58,10 +58,41 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
+* Promises (Ecmascript 6)
+
 Things to consider:
 * https://google.github.io/styleguide/javascriptguide.xml
 
-# CSS Style
+# CSS Coding Style
+The following tools are used for CSS authoring.
+* **LESS** - i.e. unprocessed CSS files have a .less extension. @ is used for variables - http://lesscss.org/
+* **AutoPrefixer** - i.e. do not use `--webkit-`, `--moz-`, or other prefixes. They are added automatically.
+
+The CSS coding style should follow the **RSCSS** style guidelines.
+
+http://rscss.io/
+
+**RSCSS** is a nicer alternative to [BEM](https://css-tricks.com/bem-101/). 
+
+You should try to avoid being too clever **LESS** features (i.e. recursion). **LESS** should primarily be used to author shorter, simpler, easier to understand style sheets.
+
+The toolchain is configured to automatically process all `.less` files in the `/src/` folder, and merge them all together as a single `.css` file, which is included in the HTML.
+
+## RSCSS Style Addendum
+#### Namespaces
+Like function namespaces, CSS class namespaces should be added via a prefix and an underscore (i.e. `myns_big-button`). In practice this may not be common, but when creating a standalone style-sheet for use elsewhere, prefix all components and elements with a namespace like so:
+
+```css
+.jtv_search-form {
+  > .jtv_field { /* ... */ }
+  > .jtv_action { /* ... */ }
+}
+```
+
+With the exception of helpers, this is the only other time underscores are used.
+
+***
+Ignore this
 
 * CSS 3 and/or 4 (via a preprocessor)
   * https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(Cascading_Style_Sheets)
