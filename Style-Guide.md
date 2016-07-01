@@ -86,6 +86,13 @@ You should try to avoid being too clever **LESS** features (i.e. recursion). **L
 The toolchain is configured to automatically process all `.less` files in the `/src/` folder, and merge them all together as a single `.css` file, which is included in the HTML.
 
 ## RSCSS Style Addendum
+#### Upper-case variables
+Like constants in other languages, variable names should be in upper case, with underscores.
+
+```
+@DEFAULT_COLOR: #FD8;
+```
+
 #### Namespaces
 Like function namespaces, CSS class namespaces should be added via a prefix and an underscore (i.e. `myns_big-button`). In practice this may not be common, but when creating a standalone style-sheet for use elsewhere, prefix all components and elements with a namespace like so:
 
