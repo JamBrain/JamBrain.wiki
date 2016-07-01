@@ -59,6 +59,8 @@ if ( defined("MY_CONSTANT") ) {
 # JavaScript Style
 
 * Promises (Ecmascript 6)
+  * https://github.com/stefanpenner/es6-promise
+  * NOTE: Syntax is wonky in IE versions before 9, but apparently a minifier can work around this issue for you. That said, IE9 will be unsupported anyway.
 
 Things to consider:
 * https://google.github.io/styleguide/javascriptguide.xml
