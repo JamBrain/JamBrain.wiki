@@ -1,2 +1,2 @@
-[Home](home)
-[Style Guide](style-guide)
+* [Home](home)
+* [Style Guide](style-guide)
