@@ -4,15 +4,25 @@ Many languages. Many styles.
 ### Tabs, not spaces
 Unless it's Markdown, prefer tabs not spaces. Each tab is 4 spaces wide.
 
-### K&R Brackets
+##### Tab multi-lines
+In certain circumstances, assignments can read nicer if they're tabbed.
+
+```js
+var less_files      = ['src/**/*.less','!src/**/_*.less'];
+var css_files       = ['src/**/*.css','!src/**/_*.css','!src/**/*.min.css'];
+var es6_in_files    = ['src/**/*.es6','!src/**/_*.es6'];
+var js_in_files     = ['src/**/*.js','!src/**/_*.js','!src/**/*.min.js'];
 ```
+
+### K&R Brackets
+```js
 if ( statement ) {
-    do_thing();
+    thing_do();
 }
 ```
 
 ### Function Naming
-```
+```js
 function ns_SubjectTheAction() {
 }
 ```
@@ -20,13 +30,16 @@ function ns_SubjectTheAction() {
 * `Subject` - One word Subject, the thing we're doing something about. Optional if the namespace is specific enough that we only need to describe the action.
 * `TheAction` - Specifically what we're doing.
 
-#### On Reading Order
+### On Reading Order
+These are a set of examples.
 ##### Users
-* `user_Get()`
-* `user_GetByMail()`
-* `user_Set()`
-* `user_Add()`
-* `user_Remove()`
+* `user_Get(...)` - Get by ID. Where applicible, ID can be implied (current user).
+* `user_GetByMail(...)` - Get by Mail
+* `user_Set(...)` - Overwrite by ID
+
+
+* `user_Add(...)` - 
+* `user_Remove(...)`
 
 ##### User Passwords
 * `user_PasswordHash()`
@@ -128,9 +141,9 @@ Like constants in other languages, variable names should be in upper case, with 
 @DEFAULT_COLOR: #FD8;
 
 .search-form {
-  > .button {
-    color: @DEFAULT_COLOR;
-  }
+    > .button {
+        color: @DEFAULT_COLOR;
+    }
 }
 ```
 
@@ -139,8 +152,8 @@ Like function namespaces, CSS class namespaces should be added via a prefix and 
 
 ```css
 .jtv_search-form {
-  > .jtv_field { /* ... */ }
-  > .jtv_action { /* ... */ }
+    > .jtv_field { /* ... */ }
+    > .jtv_action { /* ... */ }
 }
 ```
 
