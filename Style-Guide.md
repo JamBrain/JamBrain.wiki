@@ -79,7 +79,7 @@ If a file contains PHP code, don't close the last PHP tag.
 
 ```php
 <?php
-// Welcome to PHP. Notice the lack of "?>" and the end of this file
+// Welcome to PHP. Notice the lack of ?> and the end of this file
 ```
 
 ### Use const (where possible)
