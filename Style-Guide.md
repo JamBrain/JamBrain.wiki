@@ -93,14 +93,14 @@ Benchmarks: http://www.stefankrause.net/wp/?p=283
   * Created by Facebook for ReactJS: https://facebook.github.io/react/
   * Preact: http://www.jasonformat.com/wtf-is-jsx/
 * Mythril: I like the brevity (m.command), and small size: ~7k GZIP. Slow though. http://mithril.js.org/
-* Preact: "ES6". Good performance. 3k GZIP. https://github.com/developit/preact
+* Preact: "ES6". Good performance. **3k GZIP** - https://github.com/developit/preact
   * Requires Babel? JSX comes standard.
   * http://www.jasonformat.com/wtf-is-jsx/
-* Vidom: IE9+. High performance. ~10k GZIP - https://github.com/dfilatov/vidom
+* Vidom: IE9+. High performance. **~10k GZIP** - https://github.com/dfilatov/vidom
   * JSX: Babel Plugin: https://github.com/dfilatov/vidom/wiki/JSX
 * Vue: IE9+. Fulltime Dev. ~26.5k GZIP - https://github.com/vuejs/vue
   * JSX: Babel Plugin: https://github.com/vuejs/babel-plugin-transform-vue-jsx
-* Incremental DOM: Google. IE9+. Good Performance?? Not on the list above - https://github.com/google/incremental-dom
+* Incremental DOM: Google. IE9+. Good Performance?? **~2.5k GZIP** - https://github.com/google/incremental-dom
   * JSX: Babel Plugin: https://github.com/jridgewell/babel-plugin-incremental-dom
 
 # CSS Coding Style
