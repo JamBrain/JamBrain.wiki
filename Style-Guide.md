@@ -124,11 +124,11 @@ The toolchain is configured to automatically process all `.less` files in the `/
 #### Upper-case variables
 Like constants in other languages, variable names should be in upper case, with underscores.
 
-```less
+```css
 @DEFAULT_COLOR: #FD8;
 
-.jtv_search-form {
-  > .jtv_field {
+.search-form {
+  > .button {
     color: @DEFAULT_COLOR;
   }
 }
