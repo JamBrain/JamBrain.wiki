@@ -79,10 +79,20 @@ If a file contains PHP code, don't close the last PHP tag.
 
 ```php
 <?php
-// Welcome to PHP.
+// Welcome to PHP
 ```
 
 Notice the lack of `?>` and the end of this file.
+
+### "Short echo" tags encouraged
+These are standard in PHP since 5.4, so don't be afraid to use them.
+```php
+<div><?=$VARIABLE?></div>
+```
+This is the equivalent of:
+```php
+<div><?php echo $VARIABLE?></div>
+```
 
 ### Use const (where possible)
 ```js
