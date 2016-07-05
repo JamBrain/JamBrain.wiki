@@ -160,6 +160,22 @@ Incremental DOM: https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incre
 * Incremental DOM: Google. IE9+. **~2.5k GZIP** - https://github.com/google/incremental-dom
   * JSX: Babel Plugin: https://github.com/jridgewell/babel-plugin-incremental-dom
 
+##### Other?
+
+RollupJS is interesting.
+
+* http://rollupjs.org
+* https://github.com/rollup/rollup
+
+Investigate: AMD vs. CommonJS vs. ES2015 vs. Globals vs. UMD. Determine which style is ideal.
+
+***
+
+ES6 tends to be called ES2015 now. Tools like Babel refer to it as such.
+
+https://themeteorchef.com/blog/what-is-es2015/
+
+
 # CSS Coding Style
 The following tools are used for CSS authoring.
 * **LESS** - Many [QOL](https://en.wikipedia.org/wiki/Quality_of_life) features. @ is used for variables. **DOCS:** http://lesscss.org/
