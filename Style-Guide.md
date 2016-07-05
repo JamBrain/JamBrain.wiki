@@ -27,6 +27,10 @@ else {
 
 https://en.wikipedia.org/wiki/Indent_style#Variant:_Stroustrup
 
+### Breakouts
+Occasionally, a line gets too long (over 100 characters).
+
+
 ### Function Naming
 ```js
 function ns_SubjectTheAction() {
@@ -69,6 +73,14 @@ Contrary to popular belief, everything doesn't need to be an object. Often you o
 
 # PHP Style
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
+
+### Don't close <?php
+If a file contains PHP code, don't close the last PHP tag.
+
+```php
+<?php
+// Welcome to PHP. Notice the lack of "?>" and the end of this file
+```
 
 ### Use const (where possible)
 ```js
