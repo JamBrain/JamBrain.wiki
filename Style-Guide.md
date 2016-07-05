@@ -41,27 +41,29 @@ function ns_SubjectTheAction() {
 * `TheAction` - Specifically what we're doing.
 
 ### On Reading Order
-These are a set of examples.
-##### Users
-* `user_Get(...)` - Get by ID. Where applicible, ID can be implied (current user).
-* `user_GetByMail(...)` - Get by Mail
-* `user_Set(...)` - Overwrite by ID
+##### ID centric operations
+These calls operate on live data.
+* `user_Get(...)` - Get by UserID. In rare cases, UserID can be implied (current user)
+* `user_GetByMail(...)` - Get by Mail (no UserID required)
+* `user_GetIdByMail(...)` - Lookup the UserID by Mail
+* `user_Set(...)` - Overwrite by UserID
+* `user_Add(...)` - Add new. Returns UserID
+* `user_Remove(...)` - Remove by UserID
 
+##### ID-less child operations
+Subject is Passwords (User Passwords). These **DO NOT** operate on live data.
+* `user_PasswordHash(...)` - Hash a password (no DB or ID required)
+* `user_PasswordVerify(...)` - Verify a password against a hash.
 
-* `user_Add(...)` - 
-* `user_Remove(...)`
+##### ID centric child operations
+Subject is Strikes (User Strikes). These calls operate on live data.
+* `user_StrikeGet(...)` - Get Strike by StrikeID
+* `user_StrikeGetByUserId(...)` - Get Strike(s) by UserID
+* `user_StrikeAdd(...)` - Add new. Returns StrikeID
+* `user_StrikeRemove(...)` - Remove by StrikeID
 
-##### User Passwords
-* `user_PasswordHash()`
-* `user_PasswordVerify()`
-
-##### User Strikes
-* `user_StrikeGet()`
-* `user_StrikeGetByUserId()`
-* `user_StrikeAdd()`
-* `user_StrikeRemove()`
-
-The only exception are questions. Questions **must** return a boolean.
+##### Questions
+Questions **must** return a boolean.
 * `IsSubjectQuestion` - If it has something, or something is true.
 * `HasSubject` - If it has something (member, status).
 * `DoesSubjectQuestion` - If something needs to happen.
