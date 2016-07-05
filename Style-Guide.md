@@ -80,9 +80,10 @@ If a file contains PHP code, don't close the last PHP tag.
 ```php
 <?php
 // Welcome to PHP
+
 ```
 
-Notice the lack of `?>` and the end of this file.
+Notice the lack of `?>` and the end of this file. This prevents included files from accidentally emitting whitespace.
 
 ### "Short echo" tags encouraged
 These are standard in PHP since 5.4, so don't be afraid to use them.
