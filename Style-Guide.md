@@ -68,10 +68,9 @@ For consistency with other languages, use semicolons.
 
 If you're not sure what I'm talking about, semicolons in JavaScript are actually optional.
 
-### Promises
-TBD
+### Promises?
 
-http://bluebirdjs.com/docs/benchmarks.html
+Benchmarks: http://bluebirdjs.com/docs/benchmarks.html
 
 * BlueBird JS
   * http://bluebirdjs.com/
@@ -87,10 +86,15 @@ Things to consider:
 
 ### Framework?
 
-http://www.stefankrause.net/wp/?p=283
+Benchmarks: http://www.stefankrause.net/wp/?p=283
 
-* Don't need MVC..?
-* 
+* Don't need MVC...?
+* JSX is interesting (i.e. mixed XML (HTML) in JS code)
+* Mythril: I like the brevity (m.command), and small size: ~7k GZIP. Slow though. http://mithril.js.org/
+* Preact: "ES6". Good performance. 3k GZIP. https://github.com/developit/preact
+* Vidom: IE9+. High performance. ~10k GZIP - https://github.com/dfilatov/vidom
+* Vue: IE9+. Fulltime Dev. ~26.5k GZIP - https://github.com/vuejs/vue
+* Incremental DOM: Google. IE9+. Good Performance?? Not on the list above - https://github.com/google/incremental-dom
 
 # CSS Coding Style
 The following tools are used for CSS authoring.
