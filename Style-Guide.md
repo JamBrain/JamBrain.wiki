@@ -1,6 +1,6 @@
-Many languages. Many styles.
-
 # Common Styles
+Where applicable, these style rules are shared across all used languages.
+
 ### Tabs, not spaces
 Unless it's Markdown, prefer tabs not spaces. Each tab is 4 spaces wide.
 
