@@ -41,6 +41,8 @@ function ns_SubjectTheAction() {
 * `TheAction` - Specifically what we're doing.
 
 ### On Reading Order
+Calls containing the words `Get`, `Set`, `Add`, and `Remove` are expected to operate on data. Other calls will not.
+
 ##### ID centric operations
 These calls operate on live data.
 * `user_Get(...)` - Get by UserID. In rare cases, UserID can be implied (current user)
