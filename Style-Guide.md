@@ -1,8 +1,9 @@
 This document is divided in to multiple sections
+
 1. [Common Styles](#common-styles)
-2. [PHP Coding Style](#php-coding-style)
-3. [JS Coding Style](#js-coding-style)
-4. [CSS Coding Style](#css-coding-style)
+1. [PHP Coding Style](#php-coding-style)
+1. [JS Coding Style](#js-coding-style)
+1. [CSS Coding Style](#css-coding-style)
 
 # Common Styles
 Where applicable, these style rules are shared across all used languages.
