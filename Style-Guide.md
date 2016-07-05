@@ -63,6 +63,13 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
+#### Use Semicolons
+For consistency with other languages, use semicolons.
+
+If you're not sure what I'm talking about, semicolons in JavaScript are actually optional.
+
+#### Promises
+
 * Promises (Ecmascript 6)
   * https://github.com/stefanpenner/es6-promise
   * NOTE: Syntax is wonky in IE versions before 9, but apparently a minifier can work around this issue for you. That said, IE9 will be unsupported anyway.
