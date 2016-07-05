@@ -1,3 +1,8 @@
+* [Common Styles](#common-styles)
+* [PHP Coding Style](#php-coding-style)
+* [JS Coding Style](#js-coding-style)
+* [CSS Coding Style](#css-coding-style)
+
 # Common Styles
 Where applicable, these style rules are shared across all used languages.
 
