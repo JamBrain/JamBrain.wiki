@@ -107,8 +107,8 @@ Incremental DOM: https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incre
 
 # CSS Coding Style
 The following tools are used for CSS authoring.
-* **LESS** - i.e. unprocessed CSS files have a .less extension. @ is used for variables - http://lesscss.org/
-* **AutoPrefixer** - i.e. do not use `--webkit-`, `--moz-`, or other prefixes. They are added automatically.
+* **LESS** - Many QOL features. @ is used for variables - http://lesscss.org/
+* **AutoPrefixer** - Prefixes like `-webkit-` and `-moz-` are added automatically.
 
 The CSS coding style should follow the **RSCSS** style guidelines.
 
