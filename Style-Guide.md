@@ -14,12 +14,18 @@ var es6_in_files    = ['src/**/*.es6','!src/**/_*.es6'];
 var js_in_files     = ['src/**/*.js','!src/**/_*.js','!src/**/*.min.js'];
 ```
 
-### K&R Brackets
+### K&R style brackets, Stroustrup variant
+
 ```js
 if ( statement ) {
-    thing_do();
+    thing_Do();
+}
+else {
+    thing_DoOther();
 }
 ```
+
+https://en.wikipedia.org/wiki/Indent_style#Variant:_Stroustrup
 
 ### Function Naming
 ```js
