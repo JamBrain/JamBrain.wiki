@@ -63,12 +63,12 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
-#### Use Semicolons
+### Use Semicolons
 For consistency with other languages, use semicolons.
 
 If you're not sure what I'm talking about, semicolons in JavaScript are actually optional.
 
-#### Promises
+### Promises
 
 * Promises (Ecmascript 6)
   * https://github.com/stefanpenner/es6-promise
