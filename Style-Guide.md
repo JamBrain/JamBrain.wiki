@@ -52,7 +52,7 @@ Contrary to popular belief, everything doesn't need to be an object. Often you o
 We're using PHP 7 on the live server, but at the moment the toolchain only supports PHP 5.6.
 
 ### Use const (where possible)
-```
+```js
 const MY_CONSTANT = 10;
 
 if ( defined("MY_CONSTANT") ) {
