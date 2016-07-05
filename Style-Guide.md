@@ -88,6 +88,8 @@ Things to consider:
 
 Benchmarks: http://www.stefankrause.net/wp/?p=283
 
+Incremental DOM: https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/
+
 * Don't need MVC...?
 * JSX is interesting (i.e. mixed XML (HTML) in JS code)
   * Created by Facebook for ReactJS: https://facebook.github.io/react/
@@ -100,7 +102,7 @@ Benchmarks: http://www.stefankrause.net/wp/?p=283
   * JSX: Babel Plugin: https://github.com/dfilatov/vidom/wiki/JSX
 * Vue: IE9+. Fulltime Dev. ~26.5k GZIP - https://github.com/vuejs/vue
   * JSX: Babel Plugin: https://github.com/vuejs/babel-plugin-transform-vue-jsx
-* Incremental DOM: Google. IE9+. Good Performance?? **~2.5k GZIP** - https://github.com/google/incremental-dom
+* Incremental DOM: Google. IE9+. **~2.5k GZIP** - https://github.com/google/incremental-dom
   * JSX: Babel Plugin: https://github.com/jridgewell/babel-plugin-incremental-dom
 
 # CSS Coding Style
