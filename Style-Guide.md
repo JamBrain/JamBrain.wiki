@@ -69,13 +69,28 @@ For consistency with other languages, use semicolons.
 If you're not sure what I'm talking about, semicolons in JavaScript are actually optional.
 
 ### Promises
+TBD
 
+http://bluebirdjs.com/docs/benchmarks.html
+
+* BlueBird JS
+  * http://bluebirdjs.com/
+  * Larger (~22k GZIP), Core Only (~16k GZIP)
 * Promises (Ecmascript 6)
-  * https://github.com/stefanpenner/es6-promise
+  * https://github.com/stefanpenner/es6-promise (shim)
+  * Smaller (~7k GZIP)
   * NOTE: Syntax is wonky in IE versions before 9, but apparently a minifier can work around this issue for you. That said, IE9 will be unsupported anyway.
+
 
 Things to consider:
 * https://google.github.io/styleguide/javascriptguide.xml
+
+### Framework?
+
+http://www.stefankrause.net/wp/?p=283
+
+* Don't need MVC..?
+* 
 
 # CSS Coding Style
 The following tools are used for CSS authoring.
