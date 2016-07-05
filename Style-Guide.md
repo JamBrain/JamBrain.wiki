@@ -21,7 +21,7 @@ if ( statement ) {
     thing_Do();
 }
 else {
-    thing_DoOther();
+    thing_DoOther( 25 );
 }
 ```
 
