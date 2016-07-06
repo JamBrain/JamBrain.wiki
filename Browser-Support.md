@@ -68,7 +68,7 @@ Windows Vista+
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8 and Windows Phone 8
-* Good `console.log`
+* **Good** `console.log`
   * http://caniuse.com/#feat=console-basic
 * **Can't use** `<!--[if IE]>nope<![endif]-->`
   * Alternative (user agent CSS3 selector): https://css-tricks.com/ie-10-specific-styles/
@@ -115,7 +115,7 @@ Windows 7+, ships with Windows 8 and Windows Phone 8
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1 and Windows Phone 8.1
-* `const` and `let`
+* **Variables** `const` and `let`
 * webGL
   * Firefox support requires graphics drivers
 * HTTP Strict Transport Security (always require site be accessed via HTTPS) - https://www.chromium.org/hsts
