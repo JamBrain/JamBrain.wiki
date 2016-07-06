@@ -3,6 +3,7 @@ This is a rough exploration of when certain browser features became available.
 http://caniuse.com/#compare=ie+11,edge+13,firefox+47,chrome+51,safari+9,ios_saf+9.0-9.2,android+50
 
 #### Browser Stats:
+NOTE: Opera 15+ is webkit based.
 ##### Worldwide
 * http://gs.statcounter.com/#browser_version_partially_combined-ww-monthly-201604-201606-bar
   * Nearly 92% of all users in the past 3 months use a modern Webkit, Firefox, or IE11+ browser
