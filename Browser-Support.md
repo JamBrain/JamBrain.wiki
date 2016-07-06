@@ -28,6 +28,7 @@ Windows Vista+
 * Input Events - http://caniuse.com/#feat=input-event
   * NOTE: IE9 doesn't fire events when deleting
   * All IE and Edge versions have more bugs, see above
+* `getElementsByClassName`
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
