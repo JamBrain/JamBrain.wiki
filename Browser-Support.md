@@ -2,12 +2,12 @@ This is a rough guide when certain browser features became available.
 # Microsoft
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
-* WebStorage
+* **WebStorage**
 
 ### Internet Explorer 9
 Windows Vista+
 * Canvas 2D
-* Ecmascript 5 (without Strict Mode) - http://caniuse.com/#feat=es5
+* **Ecmascript 5** (without Strict Mode) - http://caniuse.com/#feat=es5
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
