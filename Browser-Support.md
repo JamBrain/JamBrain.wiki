@@ -7,12 +7,14 @@ Windows XP+, ships with Windows 7
 ### Internet Explorer 9
 Windows Vista+
 * Canvas 2D
+* Ecmascript 5 (without Strict Mode) - http://caniuse.com/#feat=es5
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
 * IndexedDB (Partial Support)
   * Some features missing in all IE/Edge versions
   * Was buggy in Safari until just recently (Safari 10)
+* Ecmascript 5 Strict Mode
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
