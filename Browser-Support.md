@@ -91,6 +91,8 @@ Windows 7+, ships with Windows 8
     * http://stackoverflow.com/questions/16226924/is-cross-origin-postmessage-broken-in-ie10
   * Available for `<iframe>` in IE9
   * Fixed in Edge
+* CSS 3D Transformations - http://caniuse.com/#feat=transforms3d
+  * Missing support for `transform-style: preserve-3d` in IE10 and IE11
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
