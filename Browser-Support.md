@@ -10,7 +10,9 @@ Windows Vista+
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
-* IndexedDB (Partial Support. Some features missing in all IE/Edge versions)
+* IndexedDB (Partial Support)
+  * Some features missing in all IE/Edge versions
+  * Was buggy in Safari until just recently (Safari 10)
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
