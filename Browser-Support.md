@@ -51,6 +51,7 @@ Windows 7+, ships with Windows 8.1
 * PageTransitionEvent. `pageshow` and `pagehide`
 * HTML 'hidden' attribute. i.e. `<div hidden>can't see me</div>`
   * https://davidwalsh.name/html5-hidden
+  * Might be able to polyfill with CSS (IE9+): `*[hidden] { display: none; }`
 
 ### Edge 12
 Ships with Windows 10
