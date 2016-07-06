@@ -7,6 +7,7 @@ Windows XP+, ships with Windows 7
 * **WebStorage**
 * `JSON.parse` (required 'standards' mode on IE8 only)
 * Hashchange event (`url.com#foo` to `url.com#bar`)- http://caniuse.com/#feat=hashchange
+* `data-*` attributes (partial support for dataset spec) - http://caniuse.com/#feat=dataset
 
 ### Internet Explorer 9
 Windows Vista+
@@ -60,6 +61,7 @@ Windows 7+, ships with Windows 8.1
 * HTML 'hidden' attribute. i.e. `<div hidden>can't see me</div>`
   * https://davidwalsh.name/html5-hidden
   * Might be able to polyfill with CSS (IE9+): `*[hidden] { display: none !important; }`
+* `dataset` support (and `data-*` attributes) - http://caniuse.com/#feat=dataset
 
 ### Edge 12
 Ships with Windows 10
