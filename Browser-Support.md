@@ -46,6 +46,7 @@ Windows 7+, ships with Windows 8
   * https://www.zachleat.com/web/placeholder/
 * **Session History Management** - http://caniuse.com/#feat=history
   * https://developer.mozilla.org/en-US/docs/Web/API/History_API
+* `<iframe>` sandboxing - http://caniuse.com/#feat=iframe-sandbox
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
