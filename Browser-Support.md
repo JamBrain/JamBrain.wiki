@@ -9,6 +9,9 @@ Windows XP+, ships with Windows 7
 * Hashchange event (`url.com#foo` to `url.com#bar`)- http://caniuse.com/#feat=hashchange
 * `data-*` attributes (partial support for dataset spec) - http://caniuse.com/#feat=dataset
 * `innerHTML` only - http://caniuse.com/#feat=xml-serializer
+* `innerText` - http://caniuse.com/#feat=innertext
+  * Widely supported, but only recently added to Firefox
+  * Prefer `textContent` ?
 
 ### Internet Explorer 9
 Windows Vista+
@@ -34,6 +37,8 @@ Windows Vista+
   * https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent
 * `KeyboardEvent.charCode` - http://caniuse.com/#feat=keyboardevent-charcode
 * `.addEventListener()` - http://caniuse.com/#feat=addeventlistener
+* `querySelector` and `querySelectorAll` - http://caniuse.com/#feat=queryselector
+* `.textContent` - http://caniuse.com/#feat=textcontent
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
