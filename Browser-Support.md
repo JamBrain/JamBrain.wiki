@@ -1,4 +1,7 @@
 This is a rough exploration of when certain browser features became available.
+
+http://caniuse.com/#compare=ie+11,edge+13,firefox+47,chrome+51,safari+9,ios_saf+9.0-9.2,android+50
+
 # Microsoft
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
