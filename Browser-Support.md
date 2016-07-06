@@ -86,6 +86,11 @@ Windows 7+, ships with Windows 8
 * **WebSockets**
 * CSS `user-select: none` (i.e. disable text selection by users) - http://caniuse.com/#feat=user-select-none
   * requires prefixes everywhere
+* **postMessage** - http://caniuse.com/#feat=x-doc-messaging
+  * Limited support in IE10 and IE11
+    * http://stackoverflow.com/questions/16226924/is-cross-origin-postmessage-broken-in-ie10
+  * Available for `<iframe>` in IE9
+  * Fixed in Edge
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
