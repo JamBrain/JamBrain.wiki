@@ -9,6 +9,7 @@ Windows Vista+
 * Canvas 2D
 * **Ecmascript 5** (without Strict Mode) - http://caniuse.com/#feat=es5
 * **CSS3 Selectors** - http://caniuse.com/#feat=css-sel3
+* CSS @font-face
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
