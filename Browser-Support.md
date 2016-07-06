@@ -15,6 +15,7 @@ Windows Vista+
   * IE has a non-standard scaling behaviour worth knowing about (see link)
 * MP3 Audio
 * MP4 video
+* `Element.getBoundingClientRect()`
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
