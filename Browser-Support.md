@@ -3,6 +3,7 @@ This is a rough guide when certain browser features became available.
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
 * **Buggy** `console.log` (requires dev tools open)
+* Can use `<!--[if IE]>something<![endif]-->`
 * **WebStorage**
 * `JSON.parse` (required 'standards' mode on IE8 only)
 * Hashchange event (`url.com#foo` to `url.com#bar`)- http://caniuse.com/#feat=hashchange
@@ -10,6 +11,7 @@ Windows XP+, ships with Windows 7
 ### Internet Explorer 9
 Windows Vista+
 * **Buggy** `console.log` (requires dev tools open)
+* Can use `<!--[if IE]>something<![endif]-->`
 * Canvas 2D
 * **Ecmascript 5** (without Strict Mode) - http://caniuse.com/#feat=es5
 * **CSS3 Selectors** - http://caniuse.com/#feat=css-sel3
@@ -24,6 +26,7 @@ Windows Vista+
 Windows 7+, ships with Windows 8
 * Good `console.log`
   * http://caniuse.com/#feat=console-basic
+* **Can't use** `<!--[if IE]>nope<![endif]-->`
 * IndexedDB (Partial Support)
   * Some features missing in all IE/Edge versions
   * Was buggy in Safari until just recently (Safari 10)
