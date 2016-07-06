@@ -27,7 +27,7 @@ Windows 7+, ships with Windows 8
 * Good `console.log`
   * http://caniuse.com/#feat=console-basic
 * **Can't use** `<!--[if IE]>nope<![endif]-->`
-  * https://css-tricks.com/ie-10-specific-styles/
+  * Alternative (user agent CSS3 selector): https://css-tricks.com/ie-10-specific-styles/
 * IndexedDB (Partial Support)
   * Some features missing in all IE/Edge versions
   * Was buggy in Safari until just recently (Safari 10)
