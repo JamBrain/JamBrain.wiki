@@ -101,6 +101,8 @@ Windows 7+, ships with Windows 8.1
 * `dataset` support (and `data-*` attributes) - http://caniuse.com/#feat=dataset
 * Mutation Events. Observe DOM changes - http://caniuse.com/#feat=mutationobserver
 * Window.devicePixelRatio (i.e. zoom level of browser)
+* `Crypto.getRandomValues()` - http://caniuse.com/#feat=getrandomvalues
+  - Requires `ms` prefix (?) on IE11. No prefixes on Edge.
 
 ### Edge 12
 Ships with Windows 10
