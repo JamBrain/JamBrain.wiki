@@ -2,6 +2,21 @@ This is a rough exploration of when certain browser features became available.
 
 http://caniuse.com/#compare=ie+11,edge+13,firefox+47,chrome+51,safari+9,ios_saf+9.0-9.2,android+50
 
+#### Browser Stats:
+##### Worldwide
+* http://gs.statcounter.com/#browser_version_partially_combined-ww-monthly-201604-201606-bar
+  * Nearly 92% of all users in the past 3 months use a modern Webkit, Firefox, or IE11+ browser
+  * 1.5% use IE9 or IE10 (roughly half each).
+  * 1.3% use IE8
+  * 1.36% use Android Browser, and not Chrome
+
+##### North America
+* http://gs.statcounter.com/#browser_version_partially_combined-na-monthly-201604-201606-bar
+  * Also 92%, but certain browsers skew higher (IE11, iOS Safari)
+  * Nearly 2% use IE9 or IE10 (roughly half each).
+  * 1.15% use IE8
+  * 1.44% use Android Browser, and not Chrome
+
 # Microsoft
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
