@@ -10,6 +10,9 @@ Windows Vista+
 * **Ecmascript 5** (without Strict Mode) - http://caniuse.com/#feat=es5
 * **CSS3 Selectors** - http://caniuse.com/#feat=css-sel3
 * CSS @font-face
+* SVG - http://caniuse.com/#feat=svg
+  * IE has a non-standard scaling behaviour worth knowing about (see link)
+* MP3 Audio
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
@@ -17,11 +20,16 @@ Windows 7+, ships with Windows 8
   * Some features missing in all IE/Edge versions
   * Was buggy in Safari until just recently (Safari 10)
 * Ecmascript 5 Strict Mode
+* SVG Filters
+* TypedArrays - http://caniuse.com/#feat=typedarrays
+  * `U8intClampedArray` added in IE11, but not on IE mobile
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
 * webGL
+* HTTP Strict Transport Security (always require site be accessed via HTTPS) - https://www.chromium.org/hsts
+  * Was an autoupdate. Did not come stock.
 
 ### Edge 12
 Ships with Windows 10
