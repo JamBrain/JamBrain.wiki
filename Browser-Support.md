@@ -22,6 +22,7 @@ Windows Vista+
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
 * Good `console.log`
+  * http://caniuse.com/#feat=console-basic
 * IndexedDB (Partial Support)
   * Some features missing in all IE/Edge versions
   * Was buggy in Safari until just recently (Safari 10)
