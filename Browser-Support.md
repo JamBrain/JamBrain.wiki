@@ -30,7 +30,7 @@ Windows Vista+
   * All IE and Edge versions have more bugs, see above
 * `getElementsByClassName`
 * `document.head`
-* Manually call events `EventTarget.dispatchEvent()`
+* Manually call events `EventTarget.dispatchEvent()` - http://caniuse.com/#feat=dispatchevent
   * https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent
 
 ### Internet Explorer 10
