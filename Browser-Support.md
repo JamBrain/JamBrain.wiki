@@ -48,6 +48,7 @@ Windows 7+, ships with Windows 8
 * **Session History Management** - http://caniuse.com/#feat=history
   * https://developer.mozilla.org/en-US/docs/Web/API/History_API
 * `<iframe>` sandboxing - http://caniuse.com/#feat=iframe-sandbox
+* Multiple file selection support in file picker - http://caniuse.com/#feat=input-file-multiple
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
