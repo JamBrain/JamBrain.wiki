@@ -42,7 +42,7 @@ Windows 7+, ships with Windows 8.1
 
 ### Edge 12
 Ships with Windows 10
-* :)
+* Gamepad API
 
 ### Edge 13
 
