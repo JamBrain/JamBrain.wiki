@@ -18,8 +18,7 @@ Windows Vista+
 * CSS @font-face
 * SVG - http://caniuse.com/#feat=svg
   * IE has a non-standard scaling behaviour worth knowing about (see link)
-* MP3 Audio
-* MP4 video
+* `<video>` and `<audio>` elements. MP3 and MP4 support.
 * `Element.getBoundingClientRect()`
 
 ### Internet Explorer 10
