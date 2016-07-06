@@ -67,7 +67,7 @@ Windows Vista+
   * Unsupported on IE9 and IE10 in font property, and in pseudo elements
 
 ### Internet Explorer 10
-Windows 7+, ships with Windows 8
+Windows 7+, ships with Windows 8 and Windows Phone 8
 * Good `console.log`
   * http://caniuse.com/#feat=console-basic
 * **Can't use** `<!--[if IE]>nope<![endif]-->`
@@ -114,7 +114,7 @@ Windows 7+, ships with Windows 8
   * Missing support for `transform-style: preserve-3d` in IE10 and IE11
 
 ### Internet Explorer 11
-Windows 7+, ships with Windows 8.1
+Windows 7+, ships with Windows 8.1 and Windows Phone 8.1
 * `const` and `let`
 * webGL
   * Firefox support requires graphics drivers
@@ -135,11 +135,11 @@ Windows 7+, ships with Windows 8.1
   - Requires `ms` prefix (?) on IE11. No prefixes on Edge.
 
 ### Edge 12
-Ships with Windows 10
+Ships with Windows 10 and Windows Phone 10
 * Gamepad API
 
 ### Edge 13
-
+Current version
 
 # Unsupported
 ### webGL 2.0 (OpenGL ES 3.0)
