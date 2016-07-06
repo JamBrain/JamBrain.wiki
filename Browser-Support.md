@@ -24,6 +24,8 @@ Windows Vista+
 * SVG - http://caniuse.com/#feat=svg
   * IE has a non-standard scaling behaviour worth knowing about (see link)
 * `<video>` and `<audio>` elements. MP3 and MP4 support.
+* AAC audio support
+  * Limited Firefox support. Inside MP4 container, and requires codec installed.
 * `Element.getBoundingClientRect()`
 * Navigation Timing (Profiling?) Support - http://caniuse.com/#feat=nav-timing
 * DOMParser, Serialization, `outerHTML`, `adjacentHTML` - http://caniuse.com/#feat=xml-serializer
@@ -87,6 +89,7 @@ Windows 7+, ships with Windows 8
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
 * webGL
+  * Firefox support requires graphics drivers
 * HTTP Strict Transport Security (always require site be accessed via HTTPS) - https://www.chromium.org/hsts
   * Was an autoupdate. Did not come stock.
 * CORS - http://caniuse.com/#feat=cors
