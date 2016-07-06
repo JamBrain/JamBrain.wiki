@@ -49,6 +49,8 @@ Windows 7+, ships with Windows 8
   * https://developer.mozilla.org/en-US/docs/Web/API/History_API
 * `<iframe>` sandboxing - http://caniuse.com/#feat=iframe-sandbox
 * Multiple file selection support in file picker - http://caniuse.com/#feat=input-file-multiple
+* Built-in E-Mail, Telephone, URL validation - http://caniuse.com/#feat=input-email-tel-url
+* Deprecated Offline Spec - http://caniuse.com/#feat=offline-apps
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
@@ -77,5 +79,7 @@ Ships with Windows 10
 
 
 # Notes
-Unsure what these actually mean.
+Consider looking in to these.
 * Something to do with cut/copy/paste?? http://caniuse.com/#feat=document-execcommand
+* Editable attribute for anything? http://caniuse.com/#feat=contenteditable
+* Ranges? Might not be useful: https://developer.mozilla.org/en-US/docs/Web/API/Range
