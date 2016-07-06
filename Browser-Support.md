@@ -8,6 +8,7 @@ Windows XP+, ships with Windows 7
 * `JSON.parse` (required 'standards' mode on IE8 only)
 * Hashchange event (`url.com#foo` to `url.com#bar`)- http://caniuse.com/#feat=hashchange
 * `data-*` attributes (partial support for dataset spec) - http://caniuse.com/#feat=dataset
+* `innerHTML` only - http://caniuse.com/#feat=xml-serializer
 
 ### Internet Explorer 9
 Windows Vista+
@@ -21,6 +22,9 @@ Windows Vista+
   * IE has a non-standard scaling behaviour worth knowing about (see link)
 * `<video>` and `<audio>` elements. MP3 and MP4 support.
 * `Element.getBoundingClientRect()`
+* Navigation Timing (Profiling?) Support - http://caniuse.com/#feat=nav-timing
+* DOMParser, Serialization, `outerHTML`, `adjacentHTML` - http://caniuse.com/#feat=xml-serializer
+  * IE9 and some older Webkit browsers are missing `DOMParser.parseFromString`
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
