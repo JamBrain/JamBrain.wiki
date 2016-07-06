@@ -62,6 +62,7 @@ Windows 7+, ships with Windows 8
 * `maxlength` limit on text areas - http://caniuse.com/#feat=maxlength
 * Media Query Testing Functions - http://caniuse.com/#feat=matchmedia
   * https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Testing_media_queries
+* Run external JavaScript files Asynchronously, instead of waiting - http://caniuse.com/#feat=script-async
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
