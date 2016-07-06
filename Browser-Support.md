@@ -31,6 +31,7 @@ Windows 7+, ships with Windows 8
 * `requestAnimationFrame`
 * MessageChannel (talking to iFrames) - http://caniuse.com/#feat=channel-messaging
   * https://developer.mozilla.org/en-US/docs/Web/API/MessageChannel
+* High resolution timer `performance.now()`
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
