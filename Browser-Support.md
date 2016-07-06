@@ -10,15 +10,20 @@ Windows Vista+
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
+* IndexedDB (Partial Support. Some features missing in all IE/Edge versions)
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
 * webGL
 
-### Edge
+### Edge 12
 Ships with Windows 10
 * :)
+
+### Edge 13
+
+### Edge 14
 
 # Unsupported
 ### webGL 2.0 (OpenGL ES 3.0)
