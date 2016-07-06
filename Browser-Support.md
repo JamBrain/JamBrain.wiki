@@ -47,6 +47,7 @@ Windows 7+, ships with Windows 8.1
   * Was an autoupdate. Did not come stock.
 * CORS - http://caniuse.com/#feat=cors
   * Limited support as of IE9
+* PageTransitionEvent `pageshow` and `pagehide`
 
 ### Edge 12
 Ships with Windows 10
