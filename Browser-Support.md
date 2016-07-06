@@ -1,4 +1,4 @@
-This is a rough guide when certain browser features became available.
+This is a rough exploration of when certain browser features became available.
 # Microsoft
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
@@ -55,7 +55,7 @@ Windows 7+, ships with Windows 8
 * Multiple file selection support in file picker - http://caniuse.com/#feat=input-file-multiple
 * Built-in E-Mail, Telephone, URL validation - http://caniuse.com/#feat=input-email-tel-url
 * Deprecated Offline Spec - http://caniuse.com/#feat=offline-apps
-
+* `maxlength` limit on text areas - http://caniuse.com/#feat=maxlength
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
@@ -69,6 +69,7 @@ Windows 7+, ships with Windows 8.1
   * https://davidwalsh.name/html5-hidden
   * Might be able to polyfill with CSS (IE9+): `*[hidden] { display: none !important; }`
 * `dataset` support (and `data-*` attributes) - http://caniuse.com/#feat=dataset
+* Mutation Events. Observe DOM changes - http://caniuse.com/#feat=mutationobserver
 
 ### Edge 12
 Ships with Windows 10
