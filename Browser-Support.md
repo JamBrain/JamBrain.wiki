@@ -81,6 +81,7 @@ Windows 7+, ships with Windows 8
   * Asynchronously - http://caniuse.com/#feat=script-async
   * Deferred - http://caniuse.com/#feat=script-defer
     * NOTE: support in earlier IE versions, but you can't guarantee order
+* **WebSockets**
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
