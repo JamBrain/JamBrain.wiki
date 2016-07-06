@@ -54,3 +54,8 @@ Ships with Windows 10
 # Unsupported
 ### webGL 2.0 (OpenGL ES 3.0)
 * Experimental in both Chrome and Firefox
+
+
+# Notes
+Unsure what these actually mean.
+* Something to do with cut/copy/paste?? http://caniuse.com/#feat=document-execcommand
