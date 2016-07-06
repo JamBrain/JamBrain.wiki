@@ -3,6 +3,7 @@ This is a rough guide when certain browser features became available.
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
 * **WebStorage**
+* `JSON.parse` (required 'standards' mode on IE8 only)
 
 ### Internet Explorer 9
 Windows Vista+
@@ -13,6 +14,7 @@ Windows Vista+
 * SVG - http://caniuse.com/#feat=svg
   * IE has a non-standard scaling behaviour worth knowing about (see link)
 * MP3 Audio
+* MP4 video
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
@@ -23,6 +25,11 @@ Windows 7+, ships with Windows 8
 * SVG Filters
 * TypedArrays - http://caniuse.com/#feat=typedarrays
   * `U8intClampedArray` added in IE11, but not on IE mobile
+* Blobs
+* WebWorkers
+* `requestAnimationFrame`
+* MessageChannel (talking to iFrames) - http://caniuse.com/#feat=channel-messaging
+  * https://developer.mozilla.org/en-US/docs/Web/API/MessageChannel
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
@@ -30,6 +37,8 @@ Windows 7+, ships with Windows 8.1
 * webGL
 * HTTP Strict Transport Security (always require site be accessed via HTTPS) - https://www.chromium.org/hsts
   * Was an autoupdate. Did not come stock.
+* CORS - http://caniuse.com/#feat=cors
+  * Limited support as of IE9
 
 ### Edge 12
 Ships with Windows 10
