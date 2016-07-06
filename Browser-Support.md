@@ -2,11 +2,14 @@ This is a rough guide when certain browser features became available.
 # Microsoft
 ### Internet Explorer 8
 Windows XP+, ships with Windows 7
+
 ### Internet Explorer 9
 Windows Vista+
 * Canvas 2D
+
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
+
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
