@@ -5,6 +5,7 @@ Windows XP+, ships with Windows 7
 * **Buggy** `console.log` (requires dev tools open)
 * **WebStorage**
 * `JSON.parse` (required 'standards' mode on IE8 only)
+* Hashchange event (`url.com#foo` to `url.com#bar`)- http://caniuse.com/#feat=hashchange
 
 ### Internet Explorer 9
 Windows Vista+
@@ -47,7 +48,9 @@ Windows 7+, ships with Windows 8.1
   * Was an autoupdate. Did not come stock.
 * CORS - http://caniuse.com/#feat=cors
   * Limited support as of IE9
-* PageTransitionEvent `pageshow` and `pagehide`
+* PageTransitionEvent. `pageshow` and `pagehide`
+* HTML 'hidden' attribute. i.e. `<div hidden>can't see me</div>`
+  * https://davidwalsh.name/html5-hidden
 
 ### Edge 12
 Ships with Windows 10
