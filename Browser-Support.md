@@ -25,6 +25,9 @@ Windows Vista+
 * Navigation Timing (Profiling?) Support - http://caniuse.com/#feat=nav-timing
 * DOMParser, Serialization, `outerHTML`, `adjacentHTML` - http://caniuse.com/#feat=xml-serializer
   * IE9 and some older Webkit browsers are missing `DOMParser.parseFromString`
+* Input Events - http://caniuse.com/#feat=input-event
+  * NOTE: IE9 doesn't fire events when deleting
+  * All IE and Edge versions have more bugs, see above
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
@@ -56,6 +59,9 @@ Windows 7+, ships with Windows 8
 * Built-in E-Mail, Telephone, URL validation - http://caniuse.com/#feat=input-email-tel-url
 * Deprecated Offline Spec - http://caniuse.com/#feat=offline-apps
 * `maxlength` limit on text areas - http://caniuse.com/#feat=maxlength
+* Media Query Testing Functions - http://caniuse.com/#feat=matchmedia
+  * https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Testing_media_queries
+
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
 * `const` and `let`
