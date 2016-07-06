@@ -32,6 +32,8 @@ Windows Vista+
 * `document.head`
 * Manually call events `EventTarget.dispatchEvent()` - http://caniuse.com/#feat=dispatchevent
   * https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent
+* `KeyboardEvent.charCode` - http://caniuse.com/#feat=keyboardevent-charcode
+* `.addEventListener()` - http://caniuse.com/#feat=addeventlistener
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
