@@ -39,6 +39,11 @@ Windows Vista+
 * `.addEventListener()` - http://caniuse.com/#feat=addeventlistener
 * `querySelector` and `querySelectorAll` - http://caniuse.com/#feat=queryselector
 * `.textContent` - http://caniuse.com/#feat=textcontent
+* KeyboardEvent
+* DOMContentLoaded event
+* `getComputedStyle` - http://caniuse.com/#feat=getcomputedstyle
+* `rem` units - http://caniuse.com/#feat=rem
+  * Unsupported on IE9 and IE10 in font property, and in pseudo elements
 
 ### Internet Explorer 10
 Windows 7+, ships with Windows 8
@@ -91,6 +96,7 @@ Windows 7+, ships with Windows 8.1
   * Might be able to polyfill with CSS (IE9+): `*[hidden] { display: none !important; }`
 * `dataset` support (and `data-*` attributes) - http://caniuse.com/#feat=dataset
 * Mutation Events. Observe DOM changes - http://caniuse.com/#feat=mutationobserver
+* Window.devicePixelRatio (i.e. zoom level of browser)
 
 ### Edge 12
 Ships with Windows 10
