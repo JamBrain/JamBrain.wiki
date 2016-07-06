@@ -42,6 +42,10 @@ Windows 7+, ships with Windows 8
 * High resolution timer `performance.now()`
   * https://developer.mozilla.org/en-US/docs/Web/API/Performance/now
 * Base64 encode/decode `window.atob()` and `window.btoa()`
+* Input Placeholder Attribute - http://caniuse.com/#feat=input-placeholder
+  * https://www.zachleat.com/web/placeholder/
+* **Session History Management** - http://caniuse.com/#feat=history
+  * https://developer.mozilla.org/en-US/docs/Web/API/History_API
 
 ### Internet Explorer 11
 Windows 7+, ships with Windows 8.1
