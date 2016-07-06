@@ -46,7 +46,6 @@ Ships with Windows 10
 
 ### Edge 13
 
-### Edge 14
 
 # Unsupported
 ### webGL 2.0 (OpenGL ES 3.0)
