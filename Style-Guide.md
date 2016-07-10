@@ -118,6 +118,9 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
+* Babel vs Buble
+* ES2015 Benchmarks vs Native: https://kpdecker.github.io/six-speed/
+
 ### Use Semicolons
 For consistency with other languages, use semicolons.
 
