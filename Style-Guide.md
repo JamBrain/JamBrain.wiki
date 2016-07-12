@@ -118,13 +118,25 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
-* Babel vs Buble
-* ES2015 Benchmarks vs Native: https://kpdecker.github.io/six-speed/
-
 ### Use Semicolons
 For consistency with other languages, use semicolons.
 
 If you're not sure what I'm talking about, semicolons in JavaScript are actually optional.
+
+### Use classList for adding/removing classes
+https://developer.mozilla.org/en-US/docs/Web/API/Element/classList
+
+```
+el.classList.add('my-class');
+el.classList.remove('my-class');
+el.classList.toggle('my-class');
+...
+```
+
+### getElementsByClassName, querySelector, querySelectorAll are okay
+Go ahead and use them.
+
+TODO: Performance/optimization notes on these functions.
 
 ### Promises?
 
@@ -164,6 +176,9 @@ Incremental DOM: https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incre
   * JSX: Babel Plugin: https://github.com/jridgewell/babel-plugin-incremental-dom
 
 ##### Other?
+
+* Babel vs Buble
+* ES2015 Benchmarks vs Native: https://kpdecker.github.io/six-speed/
 
 RollupJS is interesting.
 
