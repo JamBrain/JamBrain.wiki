@@ -118,6 +118,38 @@ if ( defined("MY_CONSTANT") ) {
 
 # JavaScript Style
 
+For JS development we're using:
+* **Bublé** (for ES2015 compiling and JSX) - https://buble.surge.sh/guide/
+* **Rollup.js** (for Import/Export support) - http://rollupjs.org/
+
+This means you can use many modern JavaScript features like _the arrow_ (`var myfunc = () => { return 10; };`), Classes, and modern variable scope command `let`. For more details, see the Bublé documentation.
+
+### Use let and const instead of var
+Javascript's `var`, like the variables in PHP, are function scoped. That means this is legal.
+
+```js
+{
+    var MyVar = "hello";
+}
+console.log(MyVar);
+// outputs "hello"
+```
+Using `let` fixes this.
+
+```js
+{
+    let MyVar = "uh oh";
+}
+console.log(MyVar);
+// fail
+```
+
+And if a variable is a constant, use const.
+
+```
+const MY_CONSTANT = 25;
+```
+
 ### Use Semicolons
 For consistency with other languages, use semicolons.
 
@@ -133,12 +165,23 @@ el.classList.toggle('my-class');
 ...
 ```
 
+We're using a polyfill for legacy browser support.
+
 ### getElementsByClassName, querySelector, querySelectorAll are okay
 Go ahead and use them.
 
 TODO: Performance/optimization notes on these functions.
 
-### Promises?
+### Promises are encouraged
+
+
+
+### Async and Await
+
+Currently not available, but may be in the future.
+
+
+***
 
 Benchmarks: http://bluebirdjs.com/docs/benchmarks.html
 
