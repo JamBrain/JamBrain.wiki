@@ -173,10 +173,13 @@ Go ahead and use them.
 TODO: Performance/optimization notes on these functions.
 
 ### Promises are encouraged
+https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 ```js
 // TODO: some promising example... lol
 ```
+
+We're using a polyfill based on **when.js** ( https://github.com/cujojs/when ), but it's preferred that you stick to features outlined in the Promise spec.
 
 ### Async and Await
 
