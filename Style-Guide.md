@@ -185,6 +185,10 @@ We're using a polyfill based on **when.js** ( https://github.com/cujojs/when ), 
 
 Currently not available, but may be in the future.
 
+## Why Bublé and not Babel?
+A variety of reasons (huge 30k+ bootsrap), but this sums it up well:
+
+https://gist.github.com/angus-c/feea4e4cd0b853dc04c71fa4e7d2f83f
 
 ***
 
