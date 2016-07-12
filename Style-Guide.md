@@ -123,7 +123,9 @@ For JS development we're using:
 * **Preact.js** (for component authoring, JSX) - https://preactjs.com/
 * **When.js** (for Promise, compatible with spec) - https://github.com/cujojs/when
 
-This means you can use many modern JavaScript features like _the arrow_ (`var myfunc = () => { return 10; };`), Classes, and modern variable scope command `let`. For more details, see the Bublé documentation.
+This means you can use many modern JavaScript features like _the arrow_ (`var myfunc = () => { return 10; };`), Classes, and modern variable scope command `let`. For more details, see the Bublé documentation, or this article:
+
+https://themeteorchef.com/blog/what-is-es2015/
 
 ### Use let and const instead of var
 Javascript's `var`, like the variables in PHP, are function scoped. That means this is legal.
@@ -201,59 +203,8 @@ Benchmarks (pretty close): https://kpdecker.github.io/six-speed/
 
 ***
 
-Benchmarks: http://bluebirdjs.com/docs/benchmarks.html
-
-* BlueBird JS
-  * http://bluebirdjs.com/
-  * Larger (~22k GZIP), Core Only (~16k GZIP)
-* Promises (Ecmascript 6)
-  * https://github.com/stefanpenner/es6-promise (shim)
-  * Smaller (~7k GZIP)
-  * NOTE: Syntax is wonky in IE versions before 9, but apparently a minifier can work around this issue for you. That said, IE9 will be unsupported anyway.
-
-
 Things to consider:
 * https://google.github.io/styleguide/javascriptguide.xml
-
-### Framework?
-
-Benchmarks: http://www.stefankrause.net/wp/?p=283
-
-Incremental DOM: https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/
-
-* Don't need MVC...?
-* JSX is interesting (i.e. mixed XML (HTML) in JS code)
-  * Created by Facebook for ReactJS: https://facebook.github.io/react/
-  * Preact: http://www.jasonformat.com/wtf-is-jsx/
-* Mythril: I like the brevity (m.command), and small size: ~7k GZIP. Slow though. http://mithril.js.org/
-* Preact: "ES6". Good performance. **3k GZIP** - https://github.com/developit/preact
-  * Requires Babel? JSX comes standard.
-  * http://www.jasonformat.com/wtf-is-jsx/
-* Vidom: IE9+. High performance. **~10k GZIP** - https://github.com/dfilatov/vidom
-  * JSX: Babel Plugin: https://github.com/dfilatov/vidom/wiki/JSX
-* Vue: IE9+. Fulltime Dev. ~26.5k GZIP - https://github.com/vuejs/vue
-  * JSX: Babel Plugin: https://github.com/vuejs/babel-plugin-transform-vue-jsx
-* Incremental DOM: Google. IE9+. **~2.5k GZIP** - https://github.com/google/incremental-dom
-  * JSX: Babel Plugin: https://github.com/jridgewell/babel-plugin-incremental-dom
-
-##### Other?
-
-* Babel vs Buble
-* ES2015 Benchmarks vs Native: https://kpdecker.github.io/six-speed/
-
-RollupJS is interesting.
-
-* http://rollupjs.org
-* https://github.com/rollup/rollup
-
-Investigate: AMD vs. CommonJS vs. ES2015 vs. Globals vs. UMD. Determine which style is ideal.
-
-***
-
-ES6 tends to be called ES2015 now. Tools like Babel refer to it as such.
-
-https://themeteorchef.com/blog/what-is-es2015/
-
 
 # CSS Coding Style
 The following tools are used for CSS authoring.
@@ -300,7 +251,7 @@ With the exception of helpers, this is the only other time underscores are used.
 LESS and SASS are functionally the same. 
 
 #### LESS variables are lazy-loaded
-For some background on this, check out this article.
+For some background on this, check out this article. blah
 
 https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
 
@@ -311,55 +262,3 @@ Ultimately all the output CSS files will be concatenated together as one uber st
 Loops not very common. Better syntax in SASS.
 
 Conditionals in LESS, they look and act a bit like how media queries work.
-
-***
-Ignore this
-
-* CSS 3 and/or 4 (via a preprocessor)
-  * https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(Cascading_Style_Sheets)
-* PostCSS: https://github.com/postcss/postcss
-  * AutoPrefixer
-
-Things to consider:
-* http://codeguide.co/#css
-* BEM
-  * `.btn {}  .btn--element {}  .btn--modifier {}`
-  * http://getbem.com/naming/
-  * https://css-tricks.com/bem-101/
-* RSCSS :+1: 
-  * `.search-form {}  .search-form .-variant {}  .search-form > .button {}  ._helper {}`
-  * http://rscss.io/
-    * http://rscss.io/pitfalls.html
-  * https://github.com/rstacruz/rscss 
-* ECSS
-  * `.ns-ModuleName_Component-variant {}`
-  * http://ecss.io/slides1
-  * https://benfrain.com/blog/
-* ITCSS
-  * https://speakerdeck.com/dafed/managing-css-projects-with-itcss#49
-
-Desired Featueres:
-* Variables
-  * CSS 4: `--myvariable: value; var(--myvariable)`
-    * https://developers.google.com/web/updates/2016/02/css-variables-why-should-you-care?hl=en
-  * Less: `@myvariable: value; @myvariable`
-    * http://lesscss.org/
-    * Variables can be declared **anywhere** in a file. 
-    * If the same name is used multiple times, the last value in a scope is used.
-      * http://lesscss.org/features/#variables-feature-lazy-loading
-      * https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
-    * Made in JS, so can literally be included in your web code and run live right in the browser
-  * Sass: `$myvariable: value; $myvariable`
-    * http://sass-lang.com/
-    * Variables must be declared before they are used
-  * PHP: `$myvariable = "value"; <?=$myvariable?>`
-    * Variables must be declared before they are used
-* Nesting
-  * http://tabatkins.github.io/specs/css-nesting/
-  * The & selector (parent)
-* Mixins?
-  * Undecided how actually important this is, given that CSS is easier to understand if everything you care about is in one place (i.e. what nesting would allow).
-
-References:
-* Sass vs. Less: https://gist.github.com/chriseppstein/674726
-  * NOTE: This _was_ a decent comparison, but it's years out-of-date. Claims some features are unsupported by Less, which is not the case.
