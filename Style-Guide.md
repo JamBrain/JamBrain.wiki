@@ -183,7 +183,9 @@ We're using a polyfill based on **when.js** ( https://github.com/cujojs/when ), 
 
 ### Async and Await
 
-Currently not available, but may be in the future.
+Currently not available, but maybe in the future.
+
+I was considering [Nodent](https://github.com/MatAtBread/nodent), but it's going to require writing a plugin wrapper for Gulp (or Rollup) to get it working. Alternatively, just wait for Bublé to do it (it's on the TODO list).
 
 ## Why Bublé and not Babel?
 A variety of reasons (huge 30k+ bootsrap, faster compile times), but this sums it up well:
