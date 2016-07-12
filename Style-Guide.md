@@ -127,6 +127,8 @@ This means you can use many modern JavaScript features like _the arrow_ (`var my
 
 https://themeteorchef.com/blog/what-is-es2015/
 
+There are several additional 3rd party libraries used, but an effort is being taken to keep file size as small as possible. Total minified+gzipped code and CSS should be under 64 kilobytes, but still as small as possible (at the time of this writing it's around 40k).
+
 ### Use let and const instead of var
 Javascript's `var`, like the variables in PHP, are function scoped. That means this is legal.
 
