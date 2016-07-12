@@ -122,6 +122,7 @@ For JS development we're using:
 * **Rollup.js** (for flattening Import/Exports) - http://rollupjs.org/
 * **Preact.js** (for component authoring, JSX) - https://preactjs.com/
 * **When.js** (for a Promises polyfill, use spec) - https://github.com/cujojs/when
+* **Gulp.js** (for build scripts, both JS and CSS) - http://gulpjs.com/
 
 This means you can use many modern JavaScript features like _the arrow_ (`var myfunc = () => { return 10; };`), Classes, and modern variable scope command `let`. For more details, see the Bublé documentation, or this article:
 
