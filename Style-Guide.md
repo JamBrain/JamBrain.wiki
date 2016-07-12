@@ -186,9 +186,13 @@ We're using a polyfill based on **when.js** ( https://github.com/cujojs/when ), 
 Currently not available, but may be in the future.
 
 ## Why Bublé and not Babel?
-A variety of reasons (huge 30k+ bootsrap), but this sums it up well:
+A variety of reasons (huge 30k+ bootsrap, faster compile times), but this sums it up well:
 
 https://gist.github.com/angus-c/feea4e4cd0b853dc04c71fa4e7d2f83f
+
+It's not as full featured as Babel, but it's more about having a better language to work with than legacy JavaScript. Every simpler semantic that translates in to more code is covered here.
+
+Benchmarks (pretty close): https://kpdecker.github.io/six-speed/
 
 ***
 
