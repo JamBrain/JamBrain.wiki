@@ -181,6 +181,8 @@ https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Pr
 
 We're using a polyfill based on **when.js** ( https://github.com/cujojs/when ), but it's preferred that you stick to features outlined in the Promise spec.
 
+Benchmarks (2nd fastest lib, much smaller): http://bluebirdjs.com/docs/benchmarks.html
+
 ### Async and Await
 
 Currently not available, but maybe in the future.
