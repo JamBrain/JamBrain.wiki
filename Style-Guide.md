@@ -254,11 +254,15 @@ With the exception of helpers, this is the only other time underscores are used.
 LESS and SASS are functionally the same. 
 
 #### LESS variables are lazy-loaded
-For some background on this, check out this article. blah
+For some background on this, check out this article.
 
 https://getcrunch.co/2015/10/08/less-the-worlds-most-misunderstood-css-pre-processor/
 
 Ultimately all the output CSS files will be concatenated together as one uber stylesheet. With lazy-loading, as long as there are no naming conflicts, the order of variables in the uber stylesheet doesn't matter. Without lazy-loading, care needs to be taken so that the files are concatenated is a specific order. Any files containing dependencies required by later files must come first. With lazy-loading, this is a non-issue.
+
+It closely mirrors how CSS specificity itself works.
+
+https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/
 
 #### Something?
 
