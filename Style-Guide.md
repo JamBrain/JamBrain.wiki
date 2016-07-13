@@ -1,3 +1,7 @@
+This document is an early work in progress. The style is still currently being established.
+
+***
+
 This document is divided in to multiple sections
 
 1. [Common Styles](#common-styles)
@@ -76,10 +80,6 @@ Questions **must** return a boolean.
 * `IsSubjectQuestion` - If it has something, or something is true.
 * `HasSubject` - If it has something (member, status).
 * `DoesSubjectQuestion` - If something needs to happen.
-
-### Object overuse
-Contrary to popular belief, everything doesn't need to be an object. Often you only every need one of something (i.e. a singleton). Some tasks are only ever run once. Why is it necessary to construct an object, run the action, then destroy it? Sometimes it is necessary, due to libraries used. But whenever possible, consider simplifying an action to a simple function call.
-
 
 
 # PHP Style
