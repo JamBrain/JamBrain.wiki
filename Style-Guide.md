@@ -264,8 +264,6 @@ It closely mirrors how CSS specificity itself works.
 
 https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/
 
-#### Something?
+#### ???
 
-Loops not very common. Better syntax in SASS.
-
-Conditionals in LESS, they look and act a bit like how media queries work.
+SASS does have better syntax for loops and conditionals. But ideally, we shouldn't be using these features anyway.
