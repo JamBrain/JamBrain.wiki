@@ -34,5 +34,23 @@ You can append lines to the end like so:
 192.168.48.48	static.jammer.work
 ```
 
+If needed, you can restart networking like so:
+
+```sh
+sudo service networking restart
+```
+
+You shouldn't need to do that. You may need to close and restart your browser though.
+
 ## Windows
-TODO
+`C:\Windows\System32\Drivers\etc\hosts`
+
+Syntax is similar to the Linux. Just append your new IP/Addr lines to the end of the file.
+
+You shouldn't need to restart networking (just your web browser). Just in case though, you can try the following if an IP is sticking.
+
+```sh
+ipconfig /flushdns
+```
+
+**NOTE:** `nslookup` doesn't use the hosts file. Use `ping` to check if an IP has changed.
