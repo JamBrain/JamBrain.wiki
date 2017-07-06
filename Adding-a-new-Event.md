@@ -16,6 +16,6 @@ Lets assume the resulting ID of the event is `104`.
   * `theme-mode`=`1` to set the current mode to `1`, which is Theme Suggestions
   * `can-create`=`item/game` to allow you to join the event
 
-To feature the event:
+To feature the event, on the **ROOT NODE** (i.e. `1`):
 * Metadata
   * `featured`=`104` (i.e. the event's ID)
