@@ -1,5 +1,6 @@
 * Create a node with `type`=`event`
-  * On LDJAM, the parent should be `9` (i.e. `/events/ludum-dare/`)
+  * On LDJAM, the parent should be `9` (i.e. `/events/ludum-dare/my-event`)
+  * In the VM, you can use parent `1`, to make it a child of the root node (i.e. `/my-event`)
 * Metadata
   * `event-start` is TZ formatted start time
   * `event-end` is a TZ formatted end time
