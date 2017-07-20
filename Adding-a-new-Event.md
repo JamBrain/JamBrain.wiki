@@ -19,3 +19,8 @@ Lets assume the resulting ID of the event is `104`.
 To feature the event, on the **ROOT NODE** (i.e. `1`):
 * Metadata
   * `featured`=`104` (i.e. the event's ID)
+
+
+***
+
+This might be useful (how to add data via PHPMYADMIN): https://github.com/ludumdare/ludumdare/issues/610
