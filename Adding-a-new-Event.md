@@ -1,6 +1,6 @@
-Currently, adding events is a manual process. Here are the steps required. 
+To quickly create a new event for testing, you can use the following page: http://192.168.48.48/dev_events.php
 
-You can create nodes/metadata using PHPMyAdmin: http://192.168.48.48/dev/phpmyadmin/
+You can also manually create and edit nodes/metadata using PHPMyAdmin: http://192.168.48.48/dev/phpmyadmin/
 
 * Create a node with `type`=`event`
   * On LDJAM, the parent should be `9` (i.e. `/events/ludum-dare/my-event`)
