@@ -23,7 +23,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 
 # Getting Started
 * [Overview](Overview)
-* [Style Guide](Style Guide)
+* [Style Guide](style-guide)
 
 # Web Services
 ### Primary and Core Services
