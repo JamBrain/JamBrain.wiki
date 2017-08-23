@@ -20,6 +20,7 @@ To feature the event, on the **ROOT NODE** (i.e. `1`):
 * Metadata
   * `featured`=`104` (i.e. the event's ID)
 
+More details on the metadata are available at [Metadata Documentation](Metadata-Documentation)
 
 ***
 
