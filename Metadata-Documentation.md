@@ -1,22 +1,31 @@
 ## Event Metadata
+* Example data: [LD39 node from API](https://api.ldjam.com/vx/node/get/32802?pretty)
 * **event-start** = (start time in ISO-8601 format)
 * **event-end** = (end time in ISO-8601 format)
-* **can-create** = "item/game" (Type that can be created, enforced by the API)
-* **can-theme** = 1 (enable theme UI)
+* **can-create** = "item/game" (Allow any user to create a node of this type under this node. Strictly enforced by API.)
+* **can-theme** = 1 (Enables theme UI)
+* **can-publish** = 1 (Enables UI to allow users to publish games. API is happy to publish regardless.)
+* **can-grade** = 1 (Enables UI to allow users to place votes, API checks this meta before adding/removing votes.)
+* **event-finished** = 1 (Also enable UI for voting, to show the completed results)
 * **event-theme** = selected theme, once a theme is selected (Displayed in header-whatsup)
 * **theme-mode** = (General UI driver value that selects theme stages and controls indicating some of the event stages)
-  * 1 = Theme Selection
-  * 2 = Theme Slaughter
+  * 1 = Theme Selection (API allows theme/idea/add+remove)
+  * 2 = Theme Slaughter (API allows theme/idea/vote)
   * 3 = Theme Fusion
-  * 4 = Theme Voting
-  * 5 = Theme Voting closed: LD is active, Show ON NOW: and theme in header-whatsup
+  * 4 = Theme Voting (API allows theme/list/vote)
+  * 5 = Theme Voting closed: LD is active, Show ON NOW: and theme in header-whatsup 
   * 6 = Header shows "PLAY+RATE NOW:", and shows theme
   * 8 = Header shows "RESULTS:"
-* **theme-page-mode-N**
-* **theme-page-name-N**
+* **theme-page-mode-N** 
+  * There are up to 5 pages for theme voting, 1-5. **theme-page-mode-N** is
+    * 0 / not present = there is no page with this index
+    * 1 = Round is active. UI presents voting options for this voting round.  (API only allows page votes for this setting)
+    * 2 = Round has ended. UI shows results but does not present voting UI.
+* **theme-page-name-N** - If present, replace the default "Round N" name for a theme voting page.
 * **grade-NN** = (Name of grade for a specific index)
 * **grade-NN-optional** = 1 (when a grade can be opted out of)
-
+* **event-group-slug-N** (Not apparently used)
+* **event-group-name-N** (Not apparently used)
 
 ## Game Metadata
 * **cover** = Image to use on the games page (path to image on static content site)
