@@ -2,7 +2,7 @@
 There's now a "Ludumdare event simulator" script that will create an event and populate it with posts, comments, games, etc for you.
 * Open vagrant ssh
 * navigate to ~/www/sandbox
-* run ```./simulate_ld_event 50 actions``` - This will take around 15 minutes
+* run `./simulate_ld_event 50 actions` - This will take around 15 minutes
 * Open http://192.168.48.48/dev_events.php - Note near the end the "Set Current Event Mode" links - You can now reconfigure the event to each of the various distinct modes from theme suggestion through results. 
   * After setting a mode, you will need to flush the APCu cache, or the site might be confused until cache expires and the event node is rebuilt.
   * Open http://192.168.48.48/dev/apcu.php - Login with root/root, and click "clear cache" in the top right corner.
