@@ -16,6 +16,7 @@
   * 5 = Theme Voting closed: LD is active, Show ON NOW: and theme in header-whatsup 
   * 6 = Header shows "PLAY+RATE NOW:", and shows theme
   * 8 = Header shows "RESULTS:"
+* **theme-idea-limit** = Integer used by API to limit the number of suggestions a user can put in. Default if unset is 3
 * **theme-page-mode-N** 
   * There are up to 5 pages for theme voting, 1-5. **theme-page-mode-N** is
     * 0 / not present = there is no page with this index
