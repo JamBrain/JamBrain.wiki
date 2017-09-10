@@ -25,6 +25,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [Overview](Overview)
 * [Style Guide](style-guide)
 * [Install a local development environment (DairyBox)](/ludumdare/dairybox)
+* [Starting and rebuilding your local environment](Starting-your-and-rebuilding-your-local-environment)
 * [Create an event in your local environment for testing](Adding-a-new-Event)
 
 # Web Services
