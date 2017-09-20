@@ -4,6 +4,21 @@ This page serves as a quick overview of the structure of data on the ldjam.com s
 Nearly all of the content on the ldjam site that you interact with is currently wrapped up in two object types. Nodes, which encompass nearly everything, and Notes, which are comments. Notes may be renamed in the future due to confusion related to the similarity.
 
 ### Nodes
-A node can be a number of things based on the node type. Some common types are: `event` (A Ludumdare event on the site), `post` (a blog post), `item` (Usually subtype = `game`, a game created by a user)
+A node can be a number of things based on the node type. Some common types are: `event` (A Ludumdare event on the site), `user` (user name / biography / other data), `post` (a blog post), `item` (Usually subtype = `game`, a game created by a user)
 
 Nodes have a title and body, an author, and various other kinds of tags in the form of metadata and links.
+
+Nodes also have a parent- and the hierarchy of nodes roughly constitutes a permission system. When a Ludumdare event is active, it permits users to create an `item/game` (type/subtype) node under the event node. Blog posts are then `post` type nodes created under the game node, this is the space where the author has permission to post things.
+
+Nodes are initially created unpublished. The user can fill in the data and optionally later publish the node, at which point it becomes publicly visible on the site. When the node is published, its title is used to generate a `slug` which is used in URLs the site generates related to that node.
+
+### Notes
+`post` and `item` nodes can have comments, these are called notes. At the moment, each node can have a list of notes, which are primarily a comment text and an author. In the future there will probably be comment trees.
+
+## The API
+You can see what kinds of API requests the site is making using the F12 developer tools in your browser. All of the website's content is fetched through the API, so this provides access to anything you can see. While there are many kinds of requests, most of the interesting requests fall into the following basic types:
+
+### Get a node object from the API. (node/get)
+`https://api.ldjam.com/vx/node/get/[node ID list]`  
+[Here is a quick example](https://api.ldjam.com/vx/node/get/14241+12345?pretty) - Node IDs, if more than one, should be joined with a `+`. The API limits you to 250 nodes in a single fetch.  
+Besides the content, the node object contains a `meta` object ([Metadata Documentation](Metadata-Documentation)) and a 'link' object (links are mainly used to associate multiple authors with a game at the moment)
