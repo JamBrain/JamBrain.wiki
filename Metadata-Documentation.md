@@ -35,6 +35,10 @@
 * **link-NN-tag** = Tag id (node specifying link type) for link with given index
 * **grade-NN-out** = 1 (to opt-out of a specific category)
 
+## User Metadata
+* **avatar** = Image to use as an avatar (path to image on static content site)
+* **real-name** = Used by the site to replace the user's name, but doesn't appear to be settable on the site at the moment.
+
 ## Other Metadata
 * Root node (1) values
   * **featured** = event node id (This selects the event to use for a lot of other processes on the site)
