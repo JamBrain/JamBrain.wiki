@@ -24,7 +24,7 @@ You can see what kinds of API requests the site is making using the F12 develope
 Besides the content, the node object contains a `meta` object ([Metadata Documentation](Metadata-Documentation)) and a 'link' object (links are mainly used to associate multiple authors with a game at the moment)
 
 ### Discover a list of nodes (node/feed)
-`https://api.ldjam.com/vx/node/feed/[node]/[Methods]/[type]/[subtype]?offset=0&limit=50`
+`https://api.ldjam.com/vx/node/feed/[node]/[Methods]/[type]/[subtype]?offset=0&limit=50`  
 The feed is a complex call designed to slice the set of nodes on the site in a number of ways and provide various orderings of the data. Let's take a look at the parameters.
 * **node** - This node ID is used for filtering with some of the methods.
 * **Methods** - This is a list of method strings joined with `+`, some of them are documented below.
@@ -39,3 +39,7 @@ The feed is a complex call designed to slice the set of nodes on the site in a n
 
 The node feed returns a list of node indexes and last modified dates, which you then have to query to get the full node data. [Link to Example query](https://api.ldjam.com/vx/node/feed/32802/parent/item/game?offset=0&limit=50&pretty)
 
+### Get comments for a node
+`https://api.ldjam.com/vx/note/get/[Node ID]`  
+This call lists all of the comment (note) objects for a given node. Here's an example: [LD39 results post - note query
+](https://api.ldjam.com/vx/note/get/49176?pretty)
