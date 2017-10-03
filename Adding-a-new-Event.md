@@ -4,8 +4,6 @@ There's now a "Ludumdare event simulator" script that will create an event and p
 * navigate to ~/www/sandbox
 * run `./simulate_ld_event 50 actions` - This will take around 15 minutes
 * Open http://192.168.48.48/dev_events.php - Note near the end the "Set Current Event Mode" links - You can now reconfigure the event to each of the various distinct modes from theme suggestion through results. 
-  * After setting a mode, you will need to flush the APCu cache, or the site might be confused until cache expires and the event node is rebuilt.
-  * Open http://192.168.48.48/dev/apcu.php - Login with root/root, and click "clear cache" in the top right corner.
 * Note the presence of an "ld_event.?.event" file in http://192.168.48.48 - This contains the usernames and passwords for simulated users.
 * Also note the presence of an "ld_event.?.stats.html" in http://192.168.48.48 - This shows detailed performance information for the site API collected during the run.
 
