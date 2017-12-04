@@ -202,10 +202,12 @@ console.log( MyDate.toISOString() );                // Encode date string
 ```
 
 ```sql
-SELECT CONVERT("2012-11-25T15:52:01+00:00", DATETIME);    // Encode date string
-SELECT DATE_FORMAT(the_field_to_convert, '%Y-%m-%dT%TZ'); // Decode date string
+/* MySQL Example */
+
+SELECT CONVERT("2012-11-25T15:52:01+00:00", DATETIME);    /* Encode date string */
+SELECT DATE_FORMAT(the_field_to_convert, '%Y-%m-%dT%TZ'); /* Decode date string */
 SELECT DATE_FORMAT(CONVERT_TZ(the_field_to_convert, @@session.time_zone, '+00:00'), '%Y-%m-%dT%TZ');
-// CONVERT_TZ might be needed to properly convert to to UTC
+/* CONVERT_TZ might be needed to properly convert to to UTC */
 ```
 
 ## Errors
