@@ -25,4 +25,8 @@ author | Node that created this node | This should for all but the system create
 type | Category of node it is | This should be singular for nodes that is content of a particular category or plural of same word if it is a node that defines a category. So the node `events` defines the group of things that are events. All event nodes will have `events:id` as their parent and so their type should be `event`.
 subtype | Sub-category within category | As an example, `post` has subtype `news`, `item` has subtype `game`. These are not defined anywhere at the moment.
 subsubtype | Further categorization | Example is `jam` and `compo` for the `item`. What they are per type is not either defined anywhere at the moment.
+slug | Part of how you refer to it in an URI | The actual URI is built up by traversing the parent and superparent slugs. So a user with the slug `mike` would be found at `/users/mike` since the parent of the node is the users-node and its slug is `users`
+name | Name / Title of the node | For users its their name, for posts this is their title.
+body | Main content | The news / post / user description / game description / event description and so on. This is typically in markdown.
+
 
