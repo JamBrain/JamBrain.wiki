@@ -15,6 +15,14 @@ Now if we add a new event that node needs to be of type `event` and should have 
 
 There are three tiers of types. All nodes must have one. But some may have more. There's no explicit list of all types readily available yet. As an example things made for events are of type `item`, then subtypes are `game`/`unfinished`/`craft` and finally subsubtypes are `compo`/`jam`.
 
- 
+{|
+! Data Column
+! Explanation
+! Example
+|-
+| id
+| How you refer to the content
+| `$Node.Get(57)` on client side gets the node info of node #57.
+|}
 
 
