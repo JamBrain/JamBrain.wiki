@@ -1,0 +1,20 @@
+Let's have a look at the database!
+If you have your local environment up and running you can access your [phpMyAdmin](http://192.168.48.48/dev/phpmyadmin/) to look at the stuff discussed. Default user and password is `root`.
+
+Now lets talk about the tables, what they are for and how some of the core features work.
+
+## `sh_user` (Authentication)
+
+This table has only one usage. It is to authenticate users. It may not be used for anything else. No data may be returned from this table to the client. Therefore it is unlikely that you are interested in this table. Instead, you probably where interested in `sh_node`, because that's where the users' information is. Like most things on the site it is stored on a `node`.
+
+## `sh_node` (Main content of site)
+
+The node table defines all the main content on the site such as users, posts, games, events. Some nodes defines a new group of things. For example typically you find the first node to be of type `root`. Then you have `items` which has the `root` node as its parent.
+
+Now if we add a new event that node needs to be of type `event` and should have the `events` node as parent (probably id 5). Lets say the new event gets id `58`. This event should now have 5 as its parent. A new game that a user publishes for that event should have `58` as its parent and `5` as the superparent. Then the node id of the user goes into the `author` column. 
+
+There are three tiers of types. All nodes must have one. But some may have more. There's no explicit list of all types readily available yet. As an example things made for events are of type `item`, then subtypes are `game`/`unfinished`/`craft` and finally subsubtypes are `compo`/`jam`.
+
+ 
+
+
