@@ -28,6 +28,9 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [Starting and rebuilding your local environment](Starting-your-and-rebuilding-your-local-environment)
 * [Create an event in your local environment for testing](Adding-a-new-Event)
 
+# The parts of the system
+* [Database design](database-overview)
+
 # Web Services
 ### Primary and Core Services
 * [jammer.vg](jammer.vg) - The hub website.
