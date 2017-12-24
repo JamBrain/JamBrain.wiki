@@ -16,9 +16,10 @@ Now if we add a new event that node needs to be of type `event` and should have 
 There are three tiers of types. All nodes must have one. But some may have more. There's no explicit list of all types readily available yet. As an example things made for events are of type `item`, then subtypes are `game`/`unfinished`/`craft` and finally subsubtypes are `compo`/`jam`.
 
 
-Data Column | Explanation | Example
+Data Column | Explanation | Example / More
 ---| --- | ---
 id | How you refer to the content | `$Node.Get(57)` on client side gets the node info of node #57.
-
-
+parent | Direct parent of the node | This should be a number larger than 0 for all but the single `root` node. Only category defining nodes such as `users`, `events` and so on should have `1` as parent. All other nodes should have their category node as parent.
+superparent | Quick access to parents parent | This really could be inferred by asking what is the parent of the current node and then what is the parent of that node. But it makes queries faster.
+author | Node that created this node | This should for all but the system created nodes such as the category nodes and the root node be the `node:id` that created the current `node`.
 
