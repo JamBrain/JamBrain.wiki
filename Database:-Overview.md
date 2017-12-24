@@ -29,4 +29,15 @@ slug | Part of how you refer to it in an URI | The actual URI is built up by tra
 name | Name / Title of the node | For users its their name, for posts this is their title.
 body | Main content | The news / post / user description / game description / event description and so on. This is typically in markdown.
 
+# `sh_node_meta` (Actions on nodes)
 
+This most often defines a relationship between two nodes.
+The primary node that it concerns `a`, and when relevant, the second node it concerns `b`.
+Some special cases, there's no second node. Then `b` has value 0.
+
+Each meta has a `scope`, which can be:
+
+* **Public** (`1`) when no-one is causing the action and it is for everyone to know. This data will be cached alongside the general node-information
+* **Share** (`2`) when the information is private, accessible to both nodes `a` and `b`.
+* **Protected** (`3`) when the information is private to `a`.
+* **Server** (`4`) when the information in question is private to the server and never shared with either `a` nor `b`.
