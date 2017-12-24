@@ -38,6 +38,10 @@ Some special cases, there's no second node. Then `b` has value 0.
 Each meta has a `scope`, which can be:
 
 * **Public** (`1`) when no-one is causing the action and it is for everyone to know. This data will be cached alongside the general node-information
-* **Share** (`2`) when the information is private, accessible to both nodes `a` and `b`.
+* **Shared** (`2`) when the information is private, accessible to both nodes `a` and `b`.
 * **Protected** (`3`) when the information is private to `a`.
 * **Server** (`4`) when the information in question is private to the server and never shared with either `a` nor `b`.
+
+The `key` defines where to put the value inside the `meta` when querying the `node` and `value` is the value to be put.
+
+So if you want to add a new type of meta you have to figure out its scope and give it a new key. Then for value you don't need to have anything. For example creating a trophy-system you could add a new node in `sh_node` of type "trophies" and then you could create a new "trophy" of subtype "system" and give it name "Yearling" to denote that this is a trophy awarded to people who have been active on the site for more than one year and it isn't user-created trophy, it's a site-awared trophy. Now that new trophy node has an id. So using `sh_node_meta` the row to award a user this trophy would be to have the user id in `a`, the trophy id in `b` and put the scope to shared. Key would be `trophy`.
