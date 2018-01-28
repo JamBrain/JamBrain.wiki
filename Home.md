@@ -29,7 +29,7 @@ Welcome to the Ludum Dare/Jammer Core Development Wiki.
 * [Create an event in your local environment for testing](Adding-a-new-Event)
 
 # The parts of the system
-* [Database design](database-overview)
+* [Database design](Database:-Overview)
 
 # Web Services
 ### Primary and Core Services
