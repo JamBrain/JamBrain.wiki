@@ -73,3 +73,8 @@ For debugging, once you've started DairyBox on your local machine, you can acces
 **NOTE:** These will only work on the local machine. They will not work with other devices on your local network. They map to **192.168.48.48**, the same IP address as your virtual machine running on your local machine.
 
 To test using mobile devices, see [Testing on Mobile](testing-on-mobile).
+
+### Resources
+
+* Color palette [http://ludumdare.org/dev/palette](http://ludumdare.org/dev/palette)
+* Icons [http://192.168.48.48/dev_icons.php](http://192.168.48.48/dev_icons.php)
