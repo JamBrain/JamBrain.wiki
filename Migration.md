@@ -9,8 +9,9 @@ Things that need doing.
     * Posts
     * Authors (Users)
       * Just data like original user number, no description
+    * Screenshots/GIFs
 * recovering accounts
 
 Things that are blocking.
 
-* pizza
+* Image Storage Server (we have too much image/screenshot data to fit both collections of images in 1 place)
